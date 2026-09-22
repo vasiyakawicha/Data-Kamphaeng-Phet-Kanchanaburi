@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>สมุดบันทึกแปลงทดลอง กำแพงเพชร–กาญจนบุรี</title>
 <style>
-  html, body { margin: 0; padding: 0; background: #ede6d1; }
+  html, body { margin: 0; padding: 0; background: #f7f8fa; }
   #root { min-height: 100vh; }
 </style>
 </head>
@@ -194,6 +194,20 @@ const Satellite = (p) => (
     <path d="m3 14-2 2" />
   </IconBase>
 );
+const Menu = (p) => (
+  <IconBase {...p}>
+    <line x1="3" y1="6" x2="21" y2="6" />
+    <line x1="3" y1="12" x2="21" y2="12" />
+    <line x1="3" y1="18" x2="21" y2="18" />
+  </IconBase>
+);
+const BarChart2 = (p) => (
+  <IconBase {...p}>
+    <line x1="18" y1="20" x2="18" y2="10" />
+    <line x1="12" y1="20" x2="12" y2="4" />
+    <line x1="6" y1="20" x2="6" y2="14" />
+  </IconBase>
+);
 
 /* ---- Minimal inline chart components (replace recharts for standalone use) ---- */
 function SimpleLineChart({ points }) {
@@ -310,7 +324,7 @@ function MultiLineChart({ series }) {
    DEFAULT DATA — parsed from the field-team's original workbook
    (Data_Moist_EC_dencity_LAI__25-8-69_.xlsx)
    ============================================================ */
-const DEFAULT_DATA = {"soil":[{"id":"1k","province":"กำแพงเพชร","name":"ข้าวโพด คุณเกษม","active":true,"labTest":{"ec_1_5":0.03,"sand":70.5,"silt":16.2,"clay":13.3,"texture":"Sandy loam"},"note":null,"plantingDate":"2026-06-21","rounds":[{"round":1,"date":null,"points":[{"point":1,"coord":"P_01","d0_10":{"moist":[11.3,11.4,11.3],"ec":[0.14,0.13,0.19],"density":1.5032,"mcLab":9.1954},"d10_20":{"moist":[15.2,16.4,16.5],"ec":[0.15,0.12,0.14],"density":1.8631,"mcLab":4.9038}},{"point":2,"coord":"P_03","d0_10":{"moist":[10.4,11,11.5],"ec":[0.08,0.06,0.06],"density":1.4522,"mcLab":9.7233},"d10_20":{"moist":[12.6,12.4,11.3],"ec":[0.11,0.09,0.12],"density":1.6805,"mcLab":5.1823}},{"point":3,"coord":"P_04","d0_10":{"moist":[7.8,8.1,9.1],"ec":[0.05,0.06,0.06],"density":1.5662,"mcLab":9.0237},"d10_20":{"moist":[9.4,9.1,10.2],"ec":[0.07,0.08,0.05],"density":1.7002,"mcLab":8.7904}},{"point":4,"coord":"P_07","d0_10":{"moist":[21.5,14.3,20.3],"ec":[0.16,0.23,0.18],"density":1.5309,"mcLab":9.2744},"d10_20":{"moist":[16.5,16.1,17.2],"ec":[0.26,0.18,0.22],"density":1.8004,"mcLab":10.1598}},{"point":5,"coord":"P_09","d0_10":{"moist":[18.7,15.2,17.1],"ec":[0.22,0.16,0.17],"density":1.5883,"mcLab":13.9749},"d10_20":{"moist":[19,22.9,17.8],"ec":[0.16,0.16,0.17],"density":1.7235,"mcLab":17.9315}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"2k","province":"กำแพงเพชร","name":"มันสำปะหลังพันธุ์ระยอง 5  คุณสำรวย มาสายออ","active":true,"labTest":{"ec_1_5":0.03,"sand":86,"silt":9.5,"clay":4.5,"texture":"Loamy sand"},"note":null,"plantingDate":"2026-06-28","rounds":[{"round":1,"date":null,"points":[{"point":1,"coord":"P_04","d0_10":{"moist":[7.5,10.2,5.2],"ec":[0.03,0.01,0.04],"density":1.3149,"mcLab":16.3599},"d10_20":{"moist":[7.5,7.3,8.6],"ec":[0.01,0.01,0.01],"density":1.5985,"mcLab":10.0371}},{"point":2,"coord":"P_07","d0_10":{"moist":[7.7,10,8.8],"ec":[0.04,0.05,0.02],"density":1.3516,"mcLab":15.1526},"d10_20":{"moist":[14.2,13.6,15.2],"ec":[0.05,0.07,0.09],"density":1.5176,"mcLab":16.4482}},{"point":3,"coord":"P_14","d0_10":{"moist":[9.7,12.9,11.1],"ec":[0.1,0.11,0.11],"density":1.4563,"mcLab":10.7785},"d10_20":{"moist":[16.3,15,15.5],"ec":[0.16,0.19,0.2],"density":1.7281,"mcLab":10.2004}},{"point":4,"coord":"P_25","d0_10":{"moist":[8.9,8.4,6.8],"ec":[0.06,0.03,0.05],"density":1.4722,"mcLab":15.9806},"d10_20":{"moist":[8.1,8.4,8.7],"ec":[0.03,0.07,0.02],"density":1.6188,"mcLab":15.3529}},{"point":5,"coord":"P_32","d0_10":{"moist":[12.4,14.5,13.7],"ec":[0.14,0.15,0.1],"density":1.472,"mcLab":17.1452},"d10_20":{"moist":[10.1,10.3,11.5],"ec":[0.08,0.07,0.1],"density":1.5258,"mcLab":17.2562}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"1M","province":"กาญจนบุรี","name":"ข้าวโพดป้าสุภีร์  ชุดดิน 31","active":true,"labTest":{"ec_1_5":0.1,"sand":39.7,"silt":26.9,"clay":33.4,"texture":"Clay loam"},"note":null,"plantingDate":"2026-07-30","rounds":[{"round":1,"date":null,"points":[{"point":1,"coord":"P_03","d0_10":{"moist":[23.1,23.5,20],"ec":[0.48,0.42,0.45],"density":1.6075,"mcLab":13.498},"d10_20":{"moist":[22.8,24.3,23.3],"ec":[0.43,0.35,0.4],"density":1.3767,"mcLab":8.2062}},{"point":2,"coord":"P_05","d0_10":{"moist":[21.7,22.5,19],"ec":[0.43,0.31,0.36],"density":1.8155,"mcLab":9.6938},"d10_20":{"moist":[23,20.9,23.7],"ec":[0.37,0.32,0.43],"density":1.535,"mcLab":12.6502}},{"point":3,"coord":"P_08","d0_10":{"moist":[28.3,25.4,24.8],"ec":[0.79,0.79,0.77],"density":1.6308,"mcLab":19.557},"d10_20":{"moist":[40.4,50,50],"ec":[0.6,0.61,0.52],"density":1.6052,"mcLab":18.2573}},{"point":4,"coord":"P_10","d0_10":{"moist":[22.3,24.5,22.9],"ec":[0.67,0.59,0.63],"density":1.475,"mcLab":16.0472},"d10_20":{"moist":[24.2,22.8,23.2],"ec":[0.71,0.78,0.65],"density":1.537,"mcLab":14.3}},{"point":5,"coord":"P_12","d0_10":{"moist":[23.7,22.1,21.9],"ec":[0.46,0.38,0.4],"density":1.638,"mcLab":16.2183},"d10_20":{"moist":[22.1,24.9,24.7],"ec":[0.3,0.43,0.39],"density":1.742,"mcLab":15.2206}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"2M","province":"กาญจนบุรี","name":"ข้าวโพดชุดดิน 40 (แปลงใหม่)","active":true,"labTest":{"ec_1_5":0.48,"sand":47.9,"silt":20.4,"clay":31.7,"texture":"Sandy Clay loam"},"note":null,"plantingDate":"2026-07-30","rounds":[{"round":3,"date":null,"points":[{"point":1,"coord":"P_01","d0_10":{"moist":[0.1,0.9,0.9],"ec":[0.02,0.03,0.02],"density":1.648,"mcLab":3.9173},"d10_20":{"moist":[3.1,7.8,2.9],"ec":[0.04,0.06,0.08],"density":1.5457,"mcLab":2.9334}},{"point":2,"coord":"P_02","d0_10":{"moist":[0.2,0.2,0.5],"ec":[0.01,0.02,0.01],"density":1.7084,"mcLab":1.7694},"d10_20":{"moist":[0,0,0],"ec":[0.02,0.03,0.01],"density":1.6462,"mcLab":2.2253}},{"point":3,"coord":"P_03","d0_10":{"moist":[7.3,11.7,11.5],"ec":[0.1,0.11,0.11],"density":1.6285,"mcLab":3.9799},"d10_20":{"moist":[12,7.3,12.3],"ec":[0.2,0.18,0.17],"density":1.5934,"mcLab":4.5981}},{"point":4,"coord":"P_04","d0_10":{"moist":[16,16.2,14.8],"ec":[0.15,0.18,0.13],"density":1.5012,"mcLab":5.273},"d10_20":{"moist":[16.3,17.7,18],"ec":[0.3,0.3,0.28],"density":1.662,"mcLab":8.1535}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"3C","province":"กาญจนบุรี","name":"มันสำปะหลัง พันธุ์ระยอง 5 กลุ่มชุดดินที่ 46(แปลงใหม่ป้าสุภีย์) *ยังไม่ได้เก็บดินหาden+วัดความชื้น+EC","active":true,"labTest":{"ec_1_5":0.59,"sand":53.9,"silt":21.5,"clay":24.6,"texture":"Sandy Clay loam"},"note":null,"plantingDate":"2026-05-28","rounds":[],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"4C","province":"กาญจนบุรี","name":"มันKU50  ชุดดิน 52 (แปลงใหม่)*ยังไม่ได้เก็บดิน+วัดความชื้น+EC","active":true,"labTest":{"ec_1_5":null,"sand":null,"silt":null,"clay":null,"texture":null},"note":null,"plantingDate":"2026-06-08","rounds":[],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"5C","province":"กาญจนบุรี","name":"มันสำปะหลัง พันธุ์ระยอง 5 ชุดดิน 40 *ยังไม่ได้เก็บดิน+วัดความชื้น+EC","active":true,"labTest":{"ec_1_5":null,"sand":null,"silt":null,"clay":null,"texture":null},"note":null,"plantingDate":"2026-06-03","rounds":[],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"6C","province":"กาญจนบุรี","name":"แปลงมันสำปะหลัง พันธุ์ Ku 50 ชุดดิน 40 เก็บดินร่วมกับแปลงข้างๆ","active":true,"labTest":{"ec_1_5":0.84,"sand":70,"silt":19.2,"clay":10.8,"texture":"Sandy loam"},"note":"*กำลังหาแปลงใหม่เพิ่มเนื่องจาก มันสำปะหลังตายไปเกือบครึ่ง","plantingDate":"2026-05-14","rounds":[{"round":2,"date":null,"points":[{"point":1,"coord":"P_07","d0_10":{"moist":[0,0,0],"ec":[0.01,0.01,0.01],"density":1.3429,"mcLab":3.0523},"d10_20":{"moist":[2.4,1.8,2.1],"ec":[0.07,0.08,0.05],"density":1.6613,"mcLab":6.9854}},{"point":2,"coord":"P_09","d0_10":{"moist":[0,0,0.06],"ec":[0,0,0.01],"density":1.4707,"mcLab":1.167},"d10_20":{"moist":[2.6,2,1.3],"ec":[0.01,0.01,0.03],"density":1.65,"mcLab":0.5589}},{"point":3,"coord":"P_12","d0_10":{"moist":[0,0,0],"ec":[0,0,0],"density":1.3823,"mcLab":1.5382},"d10_20":{"moist":[0,0.1,0],"ec":[0.04,0.03,0.01],"density":1.5181,"mcLab":3.7968}},{"point":4,"coord":"P_16","d0_10":{"moist":[0,0,0],"ec":[0,0,0],"density":1.5194,"mcLab":1.5849},"d10_20":{"moist":[0.6,0,1.6],"ec":[0.03,0.03,0.03],"density":1.546,"mcLab":3.2643}},{"point":5,"coord":"P_18","d0_10":{"moist":[0,0,0],"ec":[0.01,0.01,0],"density":1.5465,"mcLab":0.2816},"d10_20":{"moist":[0,2.2,0],"ec":[0.03,0.03,0.01],"density":1.4899,"mcLab":3.5248}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"2M Not use","province":"กาญจนบุรี","name":"ข้าวโพดพี่ อินทร์  ชุดดิน 40","active":false,"labTest":{"ec_1_5":0.09,"sand":49.5,"silt":28,"clay":22.5,"texture":"Loam"},"note":"ผล Lab soil texture ไม่ตรงตามกลุ่มชุดดิน","plantingDate":"2026-07-30","rounds":[{"round":1,"date":null,"points":[{"point":1,"coord":"P_04","d0_10":{"moist":[8.9,7.6,9.7],"ec":[0.04,0.03,0.05],"density":1.2355,"mcLab":5.2457},"d10_20":{"moist":[14.6,10.8,10.8],"ec":[0.02,0.29,0.17],"density":1.2796,"mcLab":5.2653}},{"point":2,"coord":"P-09","d0_10":{"moist":[8.2,12.5,8.4],"ec":[0.06,0.02,0.06],"density":1.2171,"mcLab":6.7354},"d10_20":{"moist":[0,0,2],"ec":[0.17,0.11,0.06],"density":1.4453,"mcLab":8.5608}},{"point":3,"coord":"P_11","d0_10":{"moist":[10.6,7.3,8.6],"ec":[0.02,0.01,0.01],"density":1.3692,"mcLab":4.247},"d10_20":{"moist":[9.5,8.3,12.1],"ec":[0.02,0.07,0.05],"density":1.5263,"mcLab":7.8214}},{"point":4,"coord":"P_17","d0_10":{"moist":[7.3,11.2,10.2],"ec":[0.02,0.09,0.06],"density":1.371,"mcLab":3.8303},"d10_20":{"moist":[4.2,7.6,8.1],"ec":[0.14,0.28,0.29],"density":1.4609,"mcLab":5.4357}},{"point":5,"coord":"P_23","d0_10":{"moist":[9.7,11.3,13.9],"ec":[0.05,0.06,0.08],"density":1.3129,"mcLab":4.3317},"d10_20":{"moist":[9.4,6.7,8.1],"ec":[0.08,0.04,0.03],"density":1.3265,"mcLab":3.0707}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"3C Not use","province":"กาญจนบุรี","name":"มันระยอง5 ป้าสุภีร์  ชุดดิน 31","active":false,"labTest":{"ec_1_5":0.06,"sand":39.7,"silt":24.3,"clay":36,"texture":"Clay loam"},"note":"ต้นเหลืองใกล้ตาย","plantingDate":"2026-05-28","rounds":[{"round":1,"date":null,"points":[{"point":1,"coord":"P_01","d0_10":{"moist":[0,0,0],"ec":[0,0,0.01],"density":1.4143,"mcLab":2.1554},"d10_20":{"moist":[0,0,0],"ec":[0.01,0.01,0.01],"density":1.4878,"mcLab":2.2727}},{"point":2,"coord":"P_02","d0_10":{"moist":[0,0,0],"ec":[0.01,0.01,0.01],"density":1.4205,"mcLab":2.633},"d10_20":{"moist":[0,0.02,0],"ec":[0.01,0.01,0],"density":1.475,"mcLab":4.0986}},{"point":3,"coord":"P_03","d0_10":{"moist":[0,0,0],"ec":[0,0.01,0.01],"density":1.3201,"mcLab":2.2899},"d10_20":{"moist":[0,0,0],"ec":[0.01,0.01,0],"density":1.3954,"mcLab":4.2041}},{"point":4,"coord":"P_06","d0_10":{"moist":[0,0,0],"ec":[0.01,0.01,0],"density":1.3523,"mcLab":0.0568},"d10_20":{"moist":[0,0,0],"ec":[0.01,0.03,0.01],"density":1.3142,"mcLab":7.3294}},{"point":5,"coord":"P_07","d0_10":{"moist":[0,0,0],"ec":[0.02,0.01,0.01],"density":1.43,"mcLab":1.9527},"d10_20":{"moist":[0,0,0],"ec":[0,0.02,0.01],"density":1.3913,"mcLab":4.64}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"4C Not use","province":"กาญจนบุรี","name":"มันKU50  ชุดดิน 52 (แปลงใหม่) ผู้ช่วย","active":false,"labTest":{"ec_1_5":1.65,"sand":49.7,"silt":25.3,"clay":25,"texture":"Sandy Clay loam"},"note":"พิกเซลไม่ได้","plantingDate":"2026-06-08","rounds":[{"round":2,"date":null,"points":[{"point":1,"coord":"P_01","d0_10":{"moist":[16.1,16.2,15.6],"ec":[0.31,0.3,0.3],"density":1.4371,"mcLab":10.107},"d10_20":{"moist":[16.2,16.1,15.8],"ec":[0.68,0.53,0.43],"density":1.4154,"mcLab":11.5837}},{"point":2,"coord":"P_03","d0_10":{"moist":[12.8,14.6,14.2],"ec":[0.12,0.12,0.13],"density":1.3554,"mcLab":8.4105},"d10_20":{"moist":[16.3,21.9,20.8],"ec":[0.56,0.56,0.55],"density":1.513,"mcLab":12.0555}},{"point":3,"coord":"P_05","d0_10":{"moist":[8.3,11,7.6],"ec":[0.14,0.09,0.03],"density":1.3052,"mcLab":6.3003},"d10_20":{"moist":[10.7,13.8,13.6],"ec":[0.13,0.22,0.18],"density":1.3124,"mcLab":9.389}},{"point":4,"coord":"P_07","d0_10":{"moist":[7.1,7.9,5.8],"ec":[0.03,0.04,0.01],"density":1.204,"mcLab":16.8511},"d10_20":{"moist":[9.8,13.1,12.5],"ec":[0.35,0.22,0.16],"density":1.328,"mcLab":11.6319}},{"point":5,"coord":"P_08","d0_10":{"moist":[12.2,8.1,10.1],"ec":[0.01,0.01,0],"density":1.4095,"mcLab":6.016},"d10_20":{"moist":[10.4,10.8,12.8],"ec":[0.19,0.15,0.18],"density":1.3769,"mcLab":7.5349}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"6C Not use","province":"กาญจนบุรี","name":"มันเลาขวัญ KU50SandyLoam40- กำนัน","active":false,"labTest":{"ec_1_5":0.22,"sand":69.7,"silt":22,"clay":8.3,"texture":"Sandy loam"},"note":"ปลูก Ku50 ผสม Big ไจแอนด์","plantingDate":"2026-05-14","rounds":[{"round":1,"date":null,"points":[{"point":1,"coord":"P_03","d0_10":{"moist":[5.8,6.9,4.3],"ec":[0.03,0.05,0.05],"density":1.5032,"mcLab":4.908},"d10_20":{"moist":[9.9,8.3,7.7],"ec":[0.06,0.05,0.07],"density":1.4633,"mcLab":5.7423}},{"point":2,"coord":"P_06","d0_10":{"moist":[7,6.3,7.8],"ec":[0.04,0.03,0.04],"density":1.4399,"mcLab":7.81},"d10_20":{"moist":[7.7,7,8.7],"ec":[0.05,0.06,0.05],"density":1.4422,"mcLab":5.524}},{"point":3,"coord":"P_07","d0_10":{"moist":[8.4,8.6,9.1],"ec":[0.02,0.05,0.04],"density":1.5194,"mcLab":6.9803},"d10_20":{"moist":[13.4,8.7,8.5],"ec":[0.09,0.07,0.07],"density":1.5158,"mcLab":7.4869}},{"point":4,"coord":"P_10","d0_10":{"moist":[8,8.9,8.8],"ec":[0.05,0.04,0.04],"density":1.5065,"mcLab":7.4987},"d10_20":{"moist":[7.5,10.9,11.6],"ec":[0.02,0.03,0.02],"density":1.5158,"mcLab":9.3629}},{"point":5,"coord":"P_11","d0_10":{"moist":[10.4,9.2,9.2],"ec":[0.06,0.04,0.05],"density":1.5411,"mcLab":5.8677},"d10_20":{"moist":[11.2,10.5,11],"ec":[0.09,0.07,0.1],"density":1.5765,"mcLab":6.6461}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}}],"lai":{"kamphaengphet":[{"code":"1K","title":"แปลงข้าวโพดเลี้ยงสัตว์ พี่เกษม (1K)","province":"กำแพงเพชร","plantingDate":"2026-06-21","rounds":[{"round":1,"targetLabel":"30 DAP, 45 DAP","targetDate":"2026-07-21","points":[{"order":1,"actualDate":"2026-08-05","dap":45,"m1":{"file":"K1-P1-1","date":"20260805 10:34:16","lat":"-","long":"-","lai":2.597},"m2":{"file":"K1-P1-2","date":"20260805 10:36:31","lat":"-","long":"-","lai":2.084}},{"order":2,"actualDate":"2026-08-05","dap":45,"m1":{"file":"K1-P3-1","date":"20260805 10:21:08","lat":"-","long":"-","lai":1.779},"m2":{"file":"K1-P3-2","date":"20260805 10:22:53","lat":"-","long":"-","lai":0.8415}},{"order":3,"actualDate":"2026-08-05","dap":45,"m1":{"file":"K1-P4-1","date":"20260805 10:27:47","lat":"-","long":"-","lai":1.288},"m2":{"file":"K1-P4-2","date":"20260805 10:29:29","lat":"-","long":"-","lai":0.8972}},{"order":4,"actualDate":"2026-08-05","dap":45,"m1":{"file":"K1-P7-1","date":"20260805 10:12:15","lat":"-","long":"-","lai":2.448},"m2":{"file":"K1-P7-2","date":"20260805 10:14:16","lat":"-","long":"-","lai":1.963}},{"order":5,"actualDate":"2026-08-05","dap":45,"m1":{"file":"K1-P8-1","date":"20260805 09:51:23","lat":"-","long":"-","lai":3.162},"m2":{"file":"K1-P8-2","date":"20260805 10:04:38","lat":"-","long":"-","lai":2.506}}]},{"round":2,"targetLabel":"60 DAP","targetDate":"2026-08-20","points":[{"order":1,"actualDate":"2026-08-21","dap":61,"m1":{"file":"K1-P1-1","date":"20260821 11:49:47","lat":16.370965,"long":99.35611,"lai":2.535},"m2":{"file":"K1-P1-2","date":"20260821 11:49:52","lat":16.370962,"long":99.356103,"lai":2.558}},{"order":2,"actualDate":"2026-08-21","dap":61,"m1":{"file":"K1-P3-1","date":"20260821 11:49:27","lat":16.370964,"long":99.356674,"lai":3.074},"m2":{"file":"K1-P3-2","date":"20260821 11:49:33","lat":16.370969,"long":99.356685,"lai":3.039}},{"order":3,"actualDate":"2026-08-21","dap":61,"m1":{"file":"K1-P4-1","date":"20260821 11:49:04","lat":16.370733,"long":99.356398,"lai":2.109},"m2":{"file":"K1-P4-2","date":"20260821 11:49:13","lat":16.370726,"long":99.356394,"lai":1.636}},{"order":4,"actualDate":"2026-08-21","dap":61,"m1":{"file":"K1-P7-1","date":"20260821 11:48:41","lat":16.370681,"long":99.357047,"lai":3.114},"m2":{"file":"K1-P7-2","date":"20260821 11:48:48","lat":16.370677,"long":99.357055,"lai":3.287}},{"order":5,"actualDate":"2026-08-21","dap":61,"m1":{"file":"K1-P8-1","date":"20260821 11:47:46","lat":16.370743,"long":99.357275,"lai":3.124},"m2":{"file":"K1-P8-2","date":"20260821 11:48:23","lat":16.370739,"long":99.357286,"lai":2.722}}]},{"round":3,"targetLabel":"90 DAP","targetDate":"2026-08-20","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]}]},{"code":"2K","title":"แปลงมันสำปะหลัง พันธุ์ระยอง 5 คุณสำรวย  (2K)","province":"กำแพงเพชร","plantingDate":"2026-06-28","rounds":[{"round":1,"targetLabel":"1 MAP (30 DAP)","targetDate":"2026-07-28","points":[{"order":1,"actualDate":"2026-08-05","dap":38,"m1":{"file":"K2-P25-1","date":"20260805 11:45:38","lat":16.421713,"long":99.396125,"lai":0.03104},"m2":{"file":"K2-P25-2","date":"20260805 11:47:04","lat":16.421716,"long":99.396117,"lai":0.1278}},{"order":2,"actualDate":"2026-08-05","dap":38,"m1":{"file":"K2-P27-1","date":"20260805 11:59:38","lat":"-","long":"-","lai":0},"m2":{"file":"K2-P27-2","date":"20260805 12:02:34","lat":"-","long":"-","lai":0}},{"order":3,"actualDate":"2026-08-05","dap":38,"m1":{"file":"K2-P29-1","date":"20260805 12:06:00","lat":"-","long":"-","lai":0},"m2":{"file":"K2-P29-2","date":"20260805 12:09:19","lat":"-","long":"-","lai":0.08295}},{"order":4,"actualDate":"2026-08-05","dap":38,"m1":{"file":"K2-P32-1","date":"20260805 12:12:20","lat":"-","long":"-","lai":0},"m2":{"file":"K2-P32-2","date":"20260805 12:13:46","lat":"-","long":"-","lai":0.1743}},{"order":5,"actualDate":"2026-08-05","dap":38,"m1":{"file":"K2-P35-1","date":"20260805 12:17:22","lat":"-","long":"-","lai":0},"m2":{"file":"K2-P35-2","date":"20260805 12:19:28","lat":"-","long":"-","lai":0.07622}}]},{"round":"สำรอง","targetLabel":"ไปวัดแปลงข้าวโพดเลี้ยงสัตว์พอดีเลยแวะไปวัด","targetDate":"ไปวัดแปลงข้าวโพดเลี้ยงสัตว์พอดีเลยแวะไปวัด","points":[{"order":1,"actualDate":"2026-08-21","dap":54,"m1":{"file":"K2-P25-1","date":"20260821 15:05:45","lat":16.421665,"long":99.396096,"lai":0.8074},"m2":{"file":"K2-P25-2","date":"20260821 11:51:17","lat":16.421686,"long":99.396117,"lai":0.2086}},{"order":2,"actualDate":"2026-08-21","dap":54,"m1":{"file":"K2-P27-1","date":"20260821 11:51:29","lat":16.421336,"long":99.396422,"lai":1.815},"m2":{"file":"K2-P27-2","date":"20260821 11:51:36","lat":16.421319,"long":99.396424,"lai":0.8162}},{"order":3,"actualDate":"2026-08-21","dap":54,"m1":{"file":"K2-P29-1","date":"20260821 11:51:51","lat":16.421059,"long":99.396433,"lai":1.154},"m2":{"file":"K2-P29-2","date":"20260821 11:51:56","lat":16.421051,"long":99.396451,"lai":0.5519}},{"order":4,"actualDate":"2026-08-21","dap":54,"m1":{"file":"K2-P32-1","date":"20260821 11:52:13","lat":16.420834,"long":99.39651,"lai":1.073},"m2":{"file":"K2-P32-2","date":"20260821 11:52:18","lat":16.420831,"long":99.39651,"lai":0.3325}},{"order":5,"actualDate":"2026-08-21","dap":54,"m1":{"file":"K2-P35-1","date":"20260821 11:52:31","lat":16.420511,"long":99.396476,"lai":1.086},"m2":{"file":"K2-P35-2","date":"20260821 15:33:40","lat":16.420493,"long":99.396486,"lai":0.313}}]},{"round":2,"targetLabel":"3 MAP (90 DAP)","targetDate":"2026-09-28","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":3,"targetLabel":"6 MAP  (180 DAP)","targetDate":"2026-12-28","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":4,"targetLabel":"9 MAP  (270 DAP)","targetDate":"2027-03-28","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]}]}],"kanchanaburi":[{"code":"1M","title":"แปลงข้าวโพดเลี้ยงสัตว์ (1M)","province":"กาญจนบุรี","plantingDate":"2026-07-30","rounds":[{"round":1,"targetLabel":"30 DAP, 45 DAP","targetDate":"2026-08-29","points":[{"order":1,"actualDate":"2026-09-08","dap":40,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":"2026-09-08","dap":40,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":"2026-09-08","dap":40,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":"2026-09-08","dap":40,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":"2026-09-08","dap":40,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":2,"targetLabel":"60 DAP","targetDate":"2026-09-28","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":3,"targetLabel":"90 DAP","targetDate":"2026-10-28","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]}]},{"code":"3C","title":"แปลงมันสำปะหลัง พันธุ์ระยอง 5 ชุดดิน 46 (3C)","province":"กาญจนบุรี","plantingDate":"2026-05-28","rounds":[{"round":1,"targetLabel":"1 MAP (30 DAP)","targetDate":"2026-06-28","points":[{"order":1,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":2,"targetLabel":"3 MAP (90 DAP)","targetDate":"2026-08-28","points":[{"order":1,"actualDate":"2026-09-08","dap":103,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":"2026-09-08","dap":103,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":"2026-09-08","dap":103,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":"2026-09-08","dap":103,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":"2026-09-08","dap":103,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":3,"targetLabel":"6 MAP  (180 DAP)","targetDate":"2026-11-28","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":4,"targetLabel":"9 MAP  (270 DAP)","targetDate":"2027-02-28","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]}]},{"code":"2M","title":"แปลงข้าวโพดเลี้ยงสัตว์ (2M)","province":"กาญจนบุรี","plantingDate":"2026-07-30","rounds":[{"round":1,"targetLabel":"30 DAP, 45 DAP","targetDate":"2026-08-29","points":[{"order":1,"actualDate":"2026-09-08","dap":40,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":"2026-09-08","dap":40,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":"2026-09-08","dap":40,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":"2026-09-08","dap":40,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":"2026-09-08","dap":40,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":2,"targetLabel":"60 DAP","targetDate":"2026-09-28","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":3,"targetLabel":"90 DAP","targetDate":"2026-10-28","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]}]},{"code":"4C","title":"แปลงมันสำปะหลัง พันธุ์ Ku50 ชุดดิน 52 (4C)","province":"กาญจนบุรี","plantingDate":"2026-06-08","rounds":[{"round":1,"targetLabel":"1 MAP (30 DAP)","targetDate":"2026-07-08","points":[{"order":1,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":2,"targetLabel":"3 MAP (90 DAP)","targetDate":"2026-09-28","points":[{"order":1,"actualDate":"2026-09-08","dap":92,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":"2026-09-08","dap":92,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":"2026-09-08","dap":92,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":"2026-09-08","dap":92,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":"2026-09-08","dap":92,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":3,"targetLabel":"6 MAP  (180 DAP)","targetDate":"2026-12-08","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":4,"targetLabel":"9 MAP  (270 DAP)","targetDate":"2027-03-08","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]}]},{"code":"5C","title":"แปลงมันสำปะหลัง พันธุ์ระยอง 5 ชุดดิน 40 (5C)","province":"กาญจนบุรี","plantingDate":"2026-06-03","rounds":[{"round":1,"targetLabel":"1 MAP (30 DAP)","targetDate":"2026-07-03","points":[{"order":1,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":2,"targetLabel":"3 MAP (90 DAP)","targetDate":"2026-09-03","points":[{"order":1,"actualDate":"2026-09-08","dap":97,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":"2026-09-08","dap":97,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":"2026-09-08","dap":97,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":"2026-09-08","dap":97,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":"2026-09-08","dap":97,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":3,"targetLabel":"6 MAP  (180 DAP)","targetDate":"2026-12-03","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":4,"targetLabel":"9 MAP  (270 DAP)","targetDate":"2027-03-03","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]}]},{"code":"6C","title":"แปลงมันสำปะหลัง พันธุ์ Ku50 ชุดดิน 40 (6C)","province":"กาญจนบุรี","plantingDate":"2026-05-14","rounds":[{"round":1,"targetLabel":"1 MAP (30 DAP)","targetDate":"2026-06-14","points":[{"order":1,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":"วัดไม่ทัน","dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":2,"targetLabel":"3 MAP (90 DAP)","targetDate":"2026-08-14","points":[{"order":1,"actualDate":"2026-09-08","dap":117,"m1":{"file":"6-P14-1","date":"20260807 10:33:09","lat":14.486634,"long":99.689038,"lai":0.1992},"m2":{"file":"6-P14-2","date":"20260807 10:55:01","lat":"-","long":"-","lai":0.5446}},{"order":2,"actualDate":"2026-09-08","dap":117,"m1":{"file":"6-P15-1","date":"20260807 08:43:28","lat":14.486642,"long":99.689444,"lai":0.4795},"m2":{"file":"6-P15-2","date":"20260807 08:43:38","lat":14.486624,"long":99.689429,"lai":0.7508}},{"order":3,"actualDate":"2026-09-08","dap":117,"m1":{"file":"6-P16-1","date":"20260807 08:43:05","lat":14.486599,"long":99.689553,"lai":0.6009},"m2":{"file":"6-P16-2","date":"20260807 08:43:12","lat":14.486577,"long":99.689538,"lai":1.413}},{"order":4,"actualDate":"2026-09-08","dap":117,"m1":{"file":"6-P17-1","date":"20260807 08:42:34","lat":14.486706,"long":99.689731,"lai":0.1291},"m2":{"file":"6-P17-2","date":"20260807 08:42:42","lat":14.486682,"long":99.689727,"lai":0.1965}},{"order":5,"actualDate":"2026-09-08","dap":117,"m1":{"file":"6-P18-1","date":"20260807 08:42:08","lat":14.486752,"long":99.690131,"lai":0.2048},"m2":{"file":"6-P18-2","date":"20260807 08:42:16","lat":14.486735,"long":99.690118,"lai":0.8514}}]},{"round":3,"targetLabel":"6 MAP  (180 DAP)","targetDate":"2026-11-14","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":4,"targetLabel":"9 MAP  (270 DAP)","targetDate":"2027-02-14","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]}]}]},"editLog":[],"mapPoints":{"1k":{"province":"กำแพงเพชร","center":{"lat":16.370814,"long":99.35672},"points":[{"code":"P_01","lat":16.37098,"long":99.35615},{"code":"P_03","lat":16.37097,"long":99.35673},{"code":"P_04","lat":16.37071,"long":99.35644},{"code":"P_07","lat":16.3707,"long":99.357},{"code":"P_08","lat":16.37071,"long":99.35728}]},"2k":{"province":"กำแพงเพชร","center":{"lat":16.421076,"long":99.396376},"points":[{"code":"P_25","lat":16.42162,"long":99.39615},{"code":"P_27","lat":16.42135,"long":99.39644},{"code":"P_29","lat":16.42108,"long":99.39643},{"code":"P_32","lat":16.4208,"long":99.39643},{"code":"P_35","lat":16.42053,"long":99.39643}]},"1M":{"province":"กาญจนบุรี","center":{"lat":14.46901,"long":99.813956},"points":[{"code":"P_03","lat":14.46912,"long":99.81334},{"code":"P_05","lat":14.46913,"long":99.8139},{"code":"P_08","lat":14.46912,"long":99.81474},{"code":"P_10","lat":14.46884,"long":99.81362},{"code":"P_12","lat":14.46884,"long":99.81418}]},"2M":{"province":"กาญจนบุรี","center":{"lat":14.516087,"long":99.760053},"points":[{"code":"P_01","lat":14.51649,"long":99.760055},{"code":"P_02","lat":14.51623,"long":99.760057},{"code":"P_03","lat":14.51595,"long":99.760051},{"code":"P_04","lat":14.51568,"long":99.76005}]},"3C":{"province":"กาญจนบุรี","center":{"lat":14.459274,"long":99.82093},"points":[{"code":"P_06","lat":14.45959,"long":99.82054},{"code":"P_09","lat":14.4596,"long":99.82138},{"code":"P_13","lat":14.45933,"long":99.82081},{"code":"P_19","lat":14.45906,"long":99.8211},{"code":"P_22","lat":14.45879,"long":99.82082}]},"4C":{"province":"กาญจนบุรี","center":{"lat":14.538588,"long":99.786142},"points":[{"code":"P_02","lat":14.53891,"long":99.78603},{"code":"P_04","lat":14.53864,"long":99.78603},{"code":"P_05","lat":14.53864,"long":99.78631},{"code":"P_08","lat":14.53837,"long":99.78603},{"code":"P_09","lat":14.53838,"long":99.78631}]},"5C":{"province":"กาญจนบุรี","center":{"lat":14.493242,"long":99.623236},"points":[{"code":"P_02","lat":14.49357,"long":99.62273},{"code":"P_05","lat":14.4933,"long":99.62273},{"code":"P_07","lat":14.49329,"long":99.62329},{"code":"P_11","lat":14.49303,"long":99.62357},{"code":"P_12","lat":14.49302,"long":99.62386}]},"6C":{"province":"กาญจนบุรี","center":{"lat":14.486594,"long":99.689752},"points":[{"code":"P_14","lat":14.4866,"long":99.68897},{"code":"P_16","lat":14.48659,"long":99.68953},{"code":"P_17","lat":14.4866,"long":99.68981},{"code":"P_18","lat":14.48659,"long":99.69009},{"code":"P_19","lat":14.48659,"long":99.69036}]}},"satelliteSchedule":[{"id":1,"intervalDays":10,"anchorDate":"2026-08-16"},{"id":2,"intervalDays":10,"anchorDate":"2026-08-21"},{"id":3,"intervalDays":16,"anchorDate":"2026-08-29"},{"id":4,"intervalDays":16,"anchorDate":"2026-08-21"}]};
+const DEFAULT_DATA = {"soil":[{"id":"1k","province":"กำแพงเพชร","name":"ข้าวโพด คุณเกษม","active":true,"labTest":{"ec_1_5":0.03,"sand":70.5,"silt":16.2,"clay":13.3,"texture":"Sandy loam"},"note":null,"plantingDate":"2026-06-21","rounds":[{"round":1,"date":"2026-05-17","points":[{"point":1,"coord":"P_01","d0_10":{"moist":[11.3,11.4,11.3],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[15.2,16.4,16.5],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":2,"coord":"P_03","d0_10":{"moist":[10.4,11,11.5],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[12.6,12.4,11.3],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":3,"coord":"P_04","d0_10":{"moist":[7.8,8.1,9.1],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[9.4,9.1,10.2],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":4,"coord":"P_07","d0_10":{"moist":[21.5,14.3,20.3],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[16.5,16.1,17.2],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":5,"coord":"P_09","d0_10":{"moist":[18.7,15.2,17.1],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[19,22.9,17.8],"ec":[null,null,null],"density":null,"mcLab":null}}]},{"round":2,"date":"2026-07-23","points":[{"point":1,"coord":"P_01","d0_10":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[0.5,0.3,0.1],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":2,"coord":"P_03","d0_10":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[8.6,8.7,10.9],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":3,"coord":"P_04","d0_10":{"moist":[0,0,4],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[8.5,7.5,12.8],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":4,"coord":"P_07","d0_10":{"moist":[7.3,8.1,1.5],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[13.4,13.3,14.4],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":5,"coord":"P_08","d0_10":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[12.6,13.9,12.7],"ec":[null,null,null],"density":null,"mcLab":null}}]},{"round":3,"date":"2026-08-21","points":[{"point":1,"coord":"P_01","d0_10":{"moist":[15.3,11.5,13.7],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[10.9,13.6,10],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":2,"coord":"P_03","d0_10":{"moist":[15,11.7,17.5],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[17.2,15.9,17.9],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":3,"coord":"P_04","d0_10":{"moist":[11.2,12.6,12.1],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[6.8,7.4,7.2],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":4,"coord":"P_07","d0_10":{"moist":[8.1,9,9.4],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[11.7,11.6,10.5],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":5,"coord":"P_08","d0_10":{"moist":[15.9,15.6,17.2],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[19.1,17,17.9],"ec":[null,null,null],"density":null,"mcLab":null}}]},{"round":4,"date":"2026-09-20","points":[{"point":1,"coord":"P_01","d0_10":{"moist":[12.7,13.1,13],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[11.9,13.2,17],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":2,"coord":"P_03","d0_10":{"moist":[11.8,12.5,13],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[15,12.4,13.6],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":3,"coord":"P_04","d0_10":{"moist":[11.1,11.2,11.3],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[11.1,12.4,11.3],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":4,"coord":"P_07","d0_10":{"moist":[15.8,16.8,17.6],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[17.8,18.4,17.8],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":5,"coord":"P_08","d0_10":{"moist":[18.7,18.5,15.8],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[18.1,17.2,17.8],"ec":[null,null,null],"density":null,"mcLab":null}}]},{"round":5,"date":"2026-09-21","points":[{"point":1,"coord":"P_01","d0_10":{"moist":[13.6,13.2,12.8],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[18.7,15.2,13.8],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":2,"coord":"P_03","d0_10":{"moist":[10.8,12,14.7],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[12.7,12.6,15.3],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":3,"coord":"P_04","d0_10":{"moist":[15,13.7,14.1],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[17,14.8,17],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":4,"coord":"P_07","d0_10":{"moist":[15.3,17.3,16.5],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[18.5,20,16.8],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":5,"coord":"P_08","d0_10":{"moist":[11.5,11,12.8],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[14.6,15.5,17.1],"ec":[null,null,null],"density":null,"mcLab":null}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"2k","province":"กำแพงเพชร","name":"มันสำปะหลังพันธุ์ระยอง 5  คุณสำรวย มาสายออ","active":true,"labTest":{"ec_1_5":0.03,"sand":86,"silt":9.5,"clay":4.5,"texture":"Loamy sand"},"note":null,"plantingDate":"2026-06-28","rounds":[{"round":1,"date":"2026-05-17","points":[{"point":1,"coord":"P_04","d0_10":{"moist":[7.5,10.2,5.2],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[7.5,7.3,8.6],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":2,"coord":"P_07","d0_10":{"moist":[7.7,10,8.8],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[14.2,13.6,15.2],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":3,"coord":"P_14","d0_10":{"moist":[9.7,12.9,11.1],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[16.3,15,15.5],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":4,"coord":"P_25","d0_10":{"moist":[8.9,8.4,6.8],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[8.1,8.4,8.7],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":5,"coord":"P_32","d0_10":{"moist":[12.4,14.5,13.7],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[10.1,10.3,11.5],"ec":[null,null,null],"density":null,"mcLab":null}}]},{"round":2,"date":"2026-08-21","points":[{"point":1,"coord":"P_25","d0_10":{"moist":[3.1,3.5,2.1],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[0.4,2.7,0.1],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":2,"coord":"P_27","d0_10":{"moist":[1.5,1,2.1],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[7.7,7.4,8],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":3,"coord":"P_29","d0_10":{"moist":[5.9,1.8,6.2],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[8.3,7.5,6],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":4,"coord":"P_32","d0_10":{"moist":[11.8,17.1,11],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[14.7,10.5,14.6],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":5,"coord":"P_35","d0_10":{"moist":[12.3,15.4,16.1],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[9.7,11.1,9.8],"ec":[null,null,null],"density":null,"mcLab":null}}]},{"round":3,"date":"2026-09-20","points":[{"point":1,"coord":"P_25","d0_10":{"moist":[8.7,8.1,7.9],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[7.6,8,8],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":2,"coord":"P_27","d0_10":{"moist":[6.3,6.4,6.2],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[5.8,9.6,8.1],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":3,"coord":"P_29","d0_10":{"moist":[5.1,1.6,2.2],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[3.4,7.3,7.9],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":4,"coord":"P_32","d0_10":{"moist":[8.4,9.6,9.4],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[10.2,11.2,7.2],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":5,"coord":"P_35","d0_10":{"moist":[9.5,9.9,8.9],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[10.1,10.7,10.2],"ec":[null,null,null],"density":null,"mcLab":null}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"1M","province":"กาญจนบุรี","name":"ข้าวโพดป้าสุภีร์  ชุดดิน 31","active":true,"labTest":{"ec_1_5":0.1,"sand":39.7,"silt":26.9,"clay":33.4,"texture":"Clay loam"},"note":null,"plantingDate":"2026-08-08","rounds":[{"round":1,"date":"2026-05-16","points":[{"point":1,"coord":"P_03","d0_10":{"moist":[23.1,23.5,20],"ec":[0.48,0.42,0.45],"density":1.607480135448548,"mcLab":13.498007968127498},"d10_20":{"moist":[22.8,24.3,23.3],"ec":[0.43,0.35,0.4],"density":1.376669043490119,"mcLab":8.206177893561598}},{"point":2,"coord":"P_05","d0_10":{"moist":[21.7,22.5,19],"ec":[0.43,0.31,0.36],"density":1.8154919075575873,"mcLab":9.693805559475086},"d10_20":{"moist":[23,20.9,23.7],"ec":[0.37,0.32,0.43],"density":1.5349834217701515,"mcLab":12.650200267022688}},{"point":3,"coord":"P_08","d0_10":{"moist":[28.3,25.4,24.8],"ec":[0.79,0.79,0.77],"density":1.6307917995642163,"mcLab":19.557021677662583},"d10_20":{"moist":[40.4,50,50],"ec":[0.6,0.61,0.52],"density":1.605174586250295,"mcLab":18.257261410788377}},{"point":4,"coord":"P_10","d0_10":{"moist":[22.3,24.5,22.9],"ec":[0.67,0.59,0.63],"density":1.4750391426155758,"mcLab":16.04723862452242},"d10_20":{"moist":[24.2,22.8,23.2],"ec":[0.71,0.78,0.65],"density":1.537032798835265,"mcLab":14.299999999999994}},{"point":5,"coord":"P_12","d0_10":{"moist":[23.7,22.1,21.9],"ec":[0.46,0.38,0.4],"density":1.637964619292114,"mcLab":16.21832968407883},"d10_20":{"moist":[22.1,24.9,24.7],"ec":[0.3,0.43,0.39],"density":1.7419705053466337,"mcLab":15.220588235294116}}]},{"round":2,"date":"2026-09-10","points":[{"point":1,"coord":"P_03","d0_10":{"moist":[12.7,11.1,15.3],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[17.1,17,15.6],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":2,"coord":"P_10","d0_10":{"moist":[14.2,15,17.4],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[18.5,19.8,18.1],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":3,"coord":"P_12","d0_10":{"moist":[12.2,12.6,11.4],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[11.1,13,12.9],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":4,"coord":"P_08","d0_10":{"moist":[13.6,10.6,7.5],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[10.2,9,10.1],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":5,"coord":"P_05","d0_10":{"moist":[10.6,15.3,15.1],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[15.1,15.4,15.2],"ec":[null,null,null],"density":null,"mcLab":null}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"2M","province":"กาญจนบุรี","name":"ข้าวโพดพี่ อินทร์  ชุดดิน 40","active":true,"labTest":{"ec_1_5":0.48,"sand":47.9,"silt":20.4,"clay":31.7,"texture":"Sandy Clay loam"},"note":null,"plantingDate":"2026-07-28","rounds":[{"round":1,"date":"2026-05-14","points":[{"point":1,"coord":"P_04","d0_10":{"moist":[8.9,7.6,9.7],"ec":[0.04,0.03,0.05],"density":1.2355181981304137,"mcLab":5.245697698527902},"d10_20":{"moist":[14.6,10.8,10.8],"ec":[0.02,0.29,0.17],"density":1.2795798050303582,"mcLab":5.265265265265255}},{"point":2,"coord":"P-09","d0_10":{"moist":[8.2,12.5,8.4],"ec":[0.06,0.02,0.06],"density":1.2170738045443907,"mcLab":6.735424121237633},"d10_20":{"moist":[0,0,2],"ec":[0.17,0.11,0.06],"density":1.4453231751714277,"mcLab":8.560794044665004}},{"point":3,"coord":"P_11","d0_10":{"moist":[10.6,7.3,8.6],"ec":[0.02,0.01,0.01],"density":1.369240051629082,"mcLab":4.2469597754911215},"d10_20":{"moist":[9.5,8.3,12.1],"ec":[0.02,0.07,0.05],"density":1.526273569243418,"mcLab":7.821416582745893}},{"point":4,"coord":"P_17","d0_10":{"moist":[7.3,11.2,10.2],"ec":[0.02,0.09,0.06],"density":1.3710332565610566,"mcLab":3.8303437967115093},"d10_20":{"moist":[4.2,7.6,8.1],"ec":[0.14,0.28,0.29],"density":1.4609496752929192,"mcLab":5.4357355777660885}},{"point":5,"coord":"P_23","d0_10":{"moist":[9.7,11.3,13.9],"ec":[0.05,0.06,0.08],"density":1.3128821823384556,"mcLab":4.331707317073179},"d10_20":{"moist":[9.4,6.7,8.1],"ec":[0.08,0.04,0.03],"density":1.3264593053948337,"mcLab":3.0706836616454405}}]},{"round":2,"date":"2026-09-10","points":[{"point":1,"coord":"P_04","d0_10":{"moist":[7.7,7.5,9.7],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[7.4,8.6,6.7],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":2,"coord":"P_10","d0_10":{"moist":[13,12.5,12.2],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[9.5,10.1,14.6],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":3,"coord":"P_15","d0_10":{"moist":[9,10.5,11.5],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[11.6,12.7,11.4],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":4,"coord":"P_16","d0_10":{"moist":[11.3,10.6,11.5],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[12.5,14,13.9],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":5,"coord":"P_22","d0_10":{"moist":[10.9,15,12.7],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[14.6,15.3,13.7],"ec":[null,null,null],"density":null,"mcLab":null}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"3C","province":"กาญจนบุรี","name":"มันสำปะหลัง พันธุ์ระยอง 5 กลุ่มชุดดินที่ 46 (แปลงใหม่ป้าสุภีย์)","active":true,"labTest":{"ec_1_5":0.59,"sand":53.9,"silt":21.5,"clay":24.6,"texture":"Sandy Clay loam"},"note":null,"plantingDate":"2026-05-28","rounds":[{"round":1,"date":"2026-07-06","points":[{"point":1,"coord":"P_06","d0_10":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[8.3,8.6,12.1],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":2,"coord":"P_09","d0_10":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[9.1,7.6,8.6],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":3,"coord":"P_13","d0_10":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[10.4,8,8.4],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":4,"coord":"P_19","d0_10":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[10.7,10.9,8],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":5,"coord":"P_22","d0_10":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[9,8.2,8.1],"ec":[null,null,null],"density":null,"mcLab":null}}]},{"round":2,"date":"2026-09-09","points":[{"point":1,"coord":"P_06","d0_10":{"moist":[8.4,8,8.9],"ec":[0.05,0.08,0.04],"density":1.3784622484220936,"mcLab":8.009663631295302},"d10_20":{"moist":[7.5,7.9,8],"ec":[0.08,0.03,0.08],"density":1.3541258957738684,"mcLab":8.059023836549379}},{"point":2,"coord":"P_09","d0_10":{"moist":[11.6,11.2,11.2],"ec":[0.15,0.18,0.19],"density":1.2542187638495763,"mcLab":12.336601307189538},"d10_20":{"moist":[12.3,9.8,12.8],"ec":[0.21,0.31,0.18],"density":1.3456722153802745,"mcLab":12.640395964210946}},{"point":3,"coord":"P_13","d0_10":{"moist":[7.6,7.8,8.5],"ec":[0.02,0.03,0.04],"density":1.4355886341121376,"mcLab":11.313347608850817},"d10_20":{"moist":[8.7,9.4,4.2],"ec":[0.13,0.11,0.11],"density":1.398443674806952,"mcLab":8.609635464370765}},{"point":4,"coord":"P_19","d0_10":{"moist":[7.8,7.4,7],"ec":[0.08,0.08,0.07],"density":1.552659298956757,"mcLab":8.777429467084628},"d10_20":{"moist":[6.3,7.9,7.8],"ec":[0.07,0.05,0.04],"density":1.3600178548360702,"mcLab":6.573742701073644}},{"point":5,"coord":"P_22","d0_10":{"moist":[7.4,7.8,7.7],"ec":[0.07,0.06,0.08],"density":1.4924588476690424,"mcLab":7.672502574665281},"d10_20":{"moist":[7.7,7.5,8.4],"ec":[0.06,0.07,0.06],"density":1.4176565847923928,"mcLab":7.679797614745213}}]},{"round":3,"date":"2026-09-10","points":[{"point":1,"coord":"P_06","d0_10":{"moist":[7.7,7.6,7.5],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[3.6,5.3,5.5],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":2,"coord":"P_09","d0_10":{"moist":[12.8,13.4,10.9],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[10.2,13.1,12.5],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":3,"coord":"P_13","d0_10":{"moist":[8.6,9,7.7],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[8.5,4,5.8],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":4,"coord":"P_19","d0_10":{"moist":[7.7,8.2,8.3],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[8.8,3.2,7.5],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":5,"coord":"P_22","d0_10":{"moist":[9,8.6,8.3],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[8.9,8.6,9.1],"ec":[null,null,null],"density":null,"mcLab":null}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"4C","province":"กาญจนบุรี","name":"มันสำปะหลัง KU50 ชุดดิน 52 (แปลงใหม่)","active":true,"labTest":{"ec_1_5":null,"sand":null,"silt":null,"clay":null,"texture":null},"note":null,"plantingDate":"2026-06-08","rounds":[{"round":1,"date":"2026-09-10","points":[{"point":1,"coord":"P_02","d0_10":{"moist":[14.9,14.7,15.5],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[14.5,12,11.1],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":2,"coord":"P_03","d0_10":{"moist":[15.2,14.4,13.7],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[10.9,13.4,13.2],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":3,"coord":"P_04","d0_10":{"moist":[14.5,15,15.2],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[15.7,16.8,14.2],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":4,"coord":"P_08","d0_10":{"moist":[15.6,15.3,15],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[14.6,13.7,11.5],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":5,"coord":"P_09","d0_10":{"moist":[15.6,14.5,12.5],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[14.8,9,10.2],"ec":[null,null,null],"density":null,"mcLab":null}}]},{"round":2,"date":"2026-09-11","points":[{"point":6,"coord":"P_02","d0_10":{"moist":[16.9,20,19.5],"ec":[0.61,0.36,0.57],"density":1.2718946410361818,"mcLab":19.99999999999999},"d10_20":{"moist":[12.5,22.1,21],"ec":[0.31,0.25,0.42],"density":1.3331197808564532,"mcLab":15.161414296694847}},{"point":7,"coord":"P_03","d0_10":{"moist":[25,20.9,18.7],"ec":[0.33,0.36,0.42],"density":1.1873578371002422,"mcLab":15.55555555555556},"d10_20":{"moist":[14.7,14,20.6],"ec":[0.17,0.17,0.13],"density":1.264977993441423,"mcLab":16.767922235722978}},{"point":8,"coord":"P_04","d0_10":{"moist":[21.2,22.5,22.7],"ec":[0.8,0.59,0.67],"density":1.2275768620030985,"mcLab":19.553422370617678},"d10_20":{"moist":[24.4,19.9,17.7],"ec":[0.13,0.29,0.03],"density":1.2132312225473025,"mcLab":15.244932432432417}},{"point":9,"coord":"P_08","d0_10":{"moist":[12.4,13,20.2],"ec":[0.34,0.47,0.39],"density":1.286496452625117,"mcLab":14.49621664675427},"d10_20":{"moist":[14.4,15.1,14.4],"ec":[0.16,0.21,0.73],"density":1.3274839939273906,"mcLab":9.783867232728662}},{"point":10,"coord":"P_09","d0_10":{"moist":[16,16.6,12.3],"ec":[0.33,0.36,0.46],"density":1.2565243130478292,"mcLab":14.4954128440367},"d10_20":{"moist":[14.7,11.7,9.2],"ec":[0.08,0.01,0.08],"density":1.290339034622205,"mcLab":8.914036132618616}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"5C","province":"กาญจนบุรี","name":"มันสำปะหลัง พันธุ์ระยอง 5 ชุดดิน 40","active":true,"labTest":{"ec_1_5":null,"sand":null,"silt":null,"clay":null,"texture":null},"note":null,"plantingDate":"2026-06-03","rounds":[{"round":1,"date":"2026-09-10","points":[{"point":1,"coord":"P_02","d0_10":{"moist":[0,4.7,0.6],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":2,"coord":"P_06","d0_10":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[0.2,0.8,0.6],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":3,"coord":"P_07","d0_10":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":4,"coord":"P_11","d0_10":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":5,"coord":"P_12","d0_10":{"moist":[0.5,0.2,0.1],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[0.7,0.6,0],"ec":[null,null,null],"density":null,"mcLab":null}}]},{"round":2,"date":"2026-09-11","points":[{"point":11,"coord":"P_02","d0_10":{"moist":[8.2,9.3,10.7],"ec":[0.05,0.08,0.06],"density":1.4092029043987988,"mcLab":17.960370841665142},"d10_20":{"moist":[10.7,10.6,12.5],"ec":[0.17,0.08,0.07],"density":1.3876844452151051,"mcLab":14.98984677865976}},{"point":12,"coord":"P_06","d0_10":{"moist":[4.5,7.9,6.1],"ec":[0.04,0.05,0.04],"density":1.601332004253207,"mcLab":14.205727083666606},"d10_20":{"moist":[7.9,11.7,7.4],"ec":[0.09,0.03,0.14],"density":1.6359152422270005,"mcLab":12.605699968681492}},{"point":13,"coord":"P_07","d0_10":{"moist":[7.1,12.5,3.1],"ec":[0.02,0.04,0.02],"density":1.6008196599869284,"mcLab":13.13810209633542},"d10_20":{"moist":[7.4,6.9,7.6],"ec":[0.09,0.02,0.03],"density":1.5449741349625805,"mcLab":12.336262643011105}},{"point":14,"coord":"P_11","d0_10":{"moist":[2.6,2.3,2.1],"ec":[0.02,0.03,0.03],"density":1.4076658715999635,"mcLab":14.613284804367598},"d10_20":{"moist":[3.7,6.4,2.7],"ec":[0.12,0.18,0.09],"density":1.4232923717214554,"mcLab":12.07703383729302}},{"point":15,"coord":"P_12","d0_10":{"moist":[0.8,4.6,3.8],"ec":[0.01,0.01,0.01],"density":1.3323512644570357,"mcLab":14.151124783695446},"d10_20":{"moist":[6,13.3,5.8],"ec":[0.09,0.09,0.14],"density":1.4225238553220376,"mcLab":12.767873221681992}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"6C","province":"กาญจนบุรี","name":"มันสำปะหลัง KU50 ชุดดิน 40","active":true,"labTest":{"ec_1_5":"ผล test จากแลปเกษตร","sand":null,"silt":null,"clay":null,"texture":null},"note":"*กำลังหาแปลงใหม่เพิ่มเนื่องจาก มันสำปะหลังตายไปเกือบครึ่ง","plantingDate":"2026-05-10","rounds":[{"round":1,"date":"2026-09-10","points":[{"point":1,"coord":"P_03","d0_10":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":2,"coord":"P_09","d0_10":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":3,"coord":"P_11","d0_10":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":4,"coord":"P_13","d0_10":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null}},{"point":5,"coord":"P_14","d0_10":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":[0,0,0],"ec":[null,null,null],"density":null,"mcLab":null}}]},{"round":2,"date":"2026-09-11","points":[{"point":16,"coord":"P_03","d0_10":{"moist":[12.5,5.3,13.5],"ec":[0.25,0.23,0.15],"density":1.4045918060022928,"mcLab":10.432245121283978},"d10_20":{"moist":[3.8,9.9,7],"ec":[0.24,0.29,0.19],"density":1.3574561335046782,"mcLab":4.566899414983968}},{"point":17,"coord":"P_09","d0_10":{"moist":[10.1,13.2,13.3],"ec":[0.12,0.2,0.08],"density":1.3917831993453325,"mcLab":12.18479661328917},"d10_20":{"moist":[7.4,9.4,8.5],"ec":[0.06,0.09,0.03],"density":1.3333759529895923,"mcLab":7.512007684918352}},{"point":18,"coord":"P_11","d0_10":{"moist":[0,0,0],"ec":[0.03,0.01,0.02],"density":1.3943449206767244,"mcLab":8.487966195112998},"d10_20":{"moist":[0,0,0],"ec":[0.01,0.01,0.01],"density":1.424060888120873,"mcLab":2.4824608742579723}},{"point":19,"coord":"P_13","d0_10":{"moist":[0,0,0],"ec":[0.25,0.23,0.15],"density":1.456850921162692,"mcLab":8.862317566379458},"d10_20":{"moist":[0,0,0],"ec":[0.01,0.01,0.01],"density":1.3546382400401469,"mcLab":4.368381240544634}},{"point":20,"coord":"P_14","d0_10":{"moist":[5.2,1.6,4.4],"ec":[0.02,0.02,0.02],"density":1.5741777581404506,"mcLab":7.648494711147275},"d10_20":{"moist":[0,0,0],"ec":[0.01,0.01,0.01],"density":1.4645360851568685,"mcLab":3.043554311701937}},{"point":"จุด","coord":"ชื่อพิกัด","d0_10":{"moist":["ความลึก 0 - 10 ซม.",null,null],"ec":[null,null,null],"density":null,"mcLab":null},"d10_20":{"moist":["ความลึก 10 - 20 ซม.",null,null],"ec":[null,null,null],"density":null,"mcLab":null}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"2M Not use","province":"กาญจนบุรี","name":"ข้าวโพดชุดดิน 40 (แปลงใหม่)","active":false,"labTest":{"ec_1_5":0.09,"sand":49.5,"silt":28,"clay":22.5,"texture":"Loam"},"note":"ผล Lab soil texture ไม่ตรงตามกลุ่มชุดดิน","plantingDate":"2026-07-30","rounds":[{"round":3,"date":null,"points":[{"point":1,"coord":"P_01","d0_10":{"moist":[0.1,0.9,0.9],"ec":[0.02,0.03,0.02],"density":1.6479553324845433,"mcLab":3.9173014145810736},"d10_20":{"moist":[3.1,7.8,2.9],"ec":[0.04,0.06,0.08],"density":1.545742651361998,"mcLab":2.9333775273450526}},{"point":2,"coord":"P_02","d0_10":{"moist":[0.2,0.2,0.5],"ec":[0.01,0.02,0.01],"density":1.708411955905397,"mcLab":1.7693807167491482},"d10_20":{"moist":[0,0,0],"ec":[0.02,0.03,0.01],"density":1.6461621275525689,"mcLab":2.2253345782757474}},{"point":3,"coord":"P_03","d0_10":{"moist":[7.3,11.7,11.5],"ec":[0.1,0.11,0.11],"density":1.6284862503659634,"mcLab":3.9798647160610274},"d10_20":{"moist":[12,7.3,12.3],"ec":[0.2,0.18,0.17],"density":1.5933906681258914,"mcLab":4.598070739549843}},{"point":4,"coord":"P_04","d0_10":{"moist":[16,16.2,14.8],"ec":[0.15,0.18,0.13],"density":1.5011687001957754,"mcLab":5.273037542662112},"d10_20":{"moist":[16.3,17.7,18],"ec":[0.3,0.3,0.28],"density":1.6620447998071999,"mcLab":8.153514180024676}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"3C Not use","province":"กาญจนบุรี","name":"มันระยอง5 ป้าสุภีร์  ชุดดิน 31","active":false,"labTest":{"ec_1_5":0.06,"sand":39.7,"silt":24.3,"clay":36,"texture":"Clay loam"},"note":"ต้นเหลืองใกล้ตาย","plantingDate":"2026-05-28","rounds":[{"round":1,"date":null,"points":[{"point":1,"coord":"P_01","d0_10":{"moist":[0,0,0],"ec":[0,0,0.01],"density":1.4143,"mcLab":2.1554},"d10_20":{"moist":[0,0,0],"ec":[0.01,0.01,0.01],"density":1.4878,"mcLab":2.2727}},{"point":2,"coord":"P_02","d0_10":{"moist":[0,0,0],"ec":[0.01,0.01,0.01],"density":1.4205,"mcLab":2.633},"d10_20":{"moist":[0,0.02,0],"ec":[0.01,0.01,0],"density":1.475,"mcLab":4.0986}},{"point":3,"coord":"P_03","d0_10":{"moist":[0,0,0],"ec":[0,0.01,0.01],"density":1.3201,"mcLab":2.2899},"d10_20":{"moist":[0,0,0],"ec":[0.01,0.01,0],"density":1.3954,"mcLab":4.2041}},{"point":4,"coord":"P_06","d0_10":{"moist":[0,0,0],"ec":[0.01,0.01,0],"density":1.3523,"mcLab":0.0568},"d10_20":{"moist":[0,0,0],"ec":[0.01,0.03,0.01],"density":1.3142,"mcLab":7.3294}},{"point":5,"coord":"P_07","d0_10":{"moist":[0,0,0],"ec":[0.02,0.01,0.01],"density":1.43,"mcLab":1.9527},"d10_20":{"moist":[0,0,0],"ec":[0,0.02,0.01],"density":1.3913,"mcLab":4.64}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"4C Not use","province":"กาญจนบุรี","name":"มันKU50  ชุดดิน 52 (แปลงใหม่) ผู้ช่วย","active":false,"labTest":{"ec_1_5":1.65,"sand":49.7,"silt":25.3,"clay":25,"texture":"Sandy Clay loam"},"note":"พิกเซลไม่ได้","plantingDate":"2026-06-08","rounds":[{"round":2,"date":null,"points":[{"point":1,"coord":"P_01","d0_10":{"moist":[16.1,16.2,15.6],"ec":[0.31,0.3,0.3],"density":1.4371,"mcLab":10.107},"d10_20":{"moist":[16.2,16.1,15.8],"ec":[0.68,0.53,0.43],"density":1.4154,"mcLab":11.5837}},{"point":2,"coord":"P_03","d0_10":{"moist":[12.8,14.6,14.2],"ec":[0.12,0.12,0.13],"density":1.3554,"mcLab":8.4105},"d10_20":{"moist":[16.3,21.9,20.8],"ec":[0.56,0.56,0.55],"density":1.513,"mcLab":12.0555}},{"point":3,"coord":"P_05","d0_10":{"moist":[8.3,11,7.6],"ec":[0.14,0.09,0.03],"density":1.3052,"mcLab":6.3003},"d10_20":{"moist":[10.7,13.8,13.6],"ec":[0.13,0.22,0.18],"density":1.3124,"mcLab":9.389}},{"point":4,"coord":"P_07","d0_10":{"moist":[7.1,7.9,5.8],"ec":[0.03,0.04,0.01],"density":1.204,"mcLab":16.8511},"d10_20":{"moist":[9.8,13.1,12.5],"ec":[0.35,0.22,0.16],"density":1.328,"mcLab":11.6319}},{"point":5,"coord":"P_08","d0_10":{"moist":[12.2,8.1,10.1],"ec":[0.01,0.01,0],"density":1.4095,"mcLab":6.016},"d10_20":{"moist":[10.4,10.8,12.8],"ec":[0.19,0.15,0.18],"density":1.3769,"mcLab":7.5349}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}},{"id":"6C Not use","province":"กาญจนบุรี","name":"มันเลาขวัญ KU50SandyLoam40- กำนัน","active":false,"labTest":{"ec_1_5":0.22,"sand":69.7,"silt":22,"clay":8.3,"texture":"Sandy loam"},"note":"ปลูก Ku50 ผสม Big ไจแอนด์","plantingDate":"2026-05-14","rounds":[{"round":1,"date":null,"points":[{"point":1,"coord":"P_03","d0_10":{"moist":[5.8,6.9,4.3],"ec":[0.03,0.05,0.05],"density":1.5032,"mcLab":4.908},"d10_20":{"moist":[9.9,8.3,7.7],"ec":[0.06,0.05,0.07],"density":1.4633,"mcLab":5.7423}},{"point":2,"coord":"P_06","d0_10":{"moist":[7,6.3,7.8],"ec":[0.04,0.03,0.04],"density":1.4399,"mcLab":7.81},"d10_20":{"moist":[7.7,7,8.7],"ec":[0.05,0.06,0.05],"density":1.4422,"mcLab":5.524}},{"point":3,"coord":"P_07","d0_10":{"moist":[8.4,8.6,9.1],"ec":[0.02,0.05,0.04],"density":1.5194,"mcLab":6.9803},"d10_20":{"moist":[13.4,8.7,8.5],"ec":[0.09,0.07,0.07],"density":1.5158,"mcLab":7.4869}},{"point":4,"coord":"P_10","d0_10":{"moist":[8,8.9,8.8],"ec":[0.05,0.04,0.04],"density":1.5065,"mcLab":7.4987},"d10_20":{"moist":[7.5,10.9,11.6],"ec":[0.02,0.03,0.02],"density":1.5158,"mcLab":9.3629}},{"point":5,"coord":"P_11","d0_10":{"moist":[10.4,9.2,9.2],"ec":[0.06,0.04,0.05],"density":1.5411,"mcLab":5.8677},"d10_20":{"moist":[11.2,10.5,11],"ec":[0.09,0.07,0.1],"density":1.5765,"mcLab":6.6461}}]}],"yield":{"value":null,"unit":"กก./ไร่","harvestDate":null,"note":null}}],"lai":{"kamphaengphet":[{"code":"1K","title":"แปลงข้าวโพดเลี้ยงสัตว์ พี่เกษม (1K)","province":"กำแพงเพชร","plantingDate":"2026-06-21","rounds":[{"round":1,"targetLabel":"30 DAP, 45 DAP","targetDate":"2026-07-21","points":[{"order":1,"actualDate":"2026-08-05","dap":45,"m1":{"file":"K1-P1-1","date":"20260805 10:34:16","lat":"-","long":"-","lai":2.597},"m2":{"file":"K1-P1-2","date":"20260805 10:36:31","lat":"-","long":"-","lai":2.084}},{"order":2,"actualDate":"2026-08-05","dap":45,"m1":{"file":"K1-P3-1","date":"20260805 10:21:08","lat":"-","long":"-","lai":1.779},"m2":{"file":"K1-P3-2","date":"20260805 10:22:53","lat":"-","long":"-","lai":0.8415}},{"order":3,"actualDate":"2026-08-05","dap":45,"m1":{"file":"K1-P4-1","date":"20260805 10:27:47","lat":"-","long":"-","lai":1.288},"m2":{"file":"K1-P4-2","date":"20260805 10:29:29","lat":"-","long":"-","lai":0.8972}},{"order":4,"actualDate":"2026-08-05","dap":45,"m1":{"file":"K1-P7-1","date":"20260805 10:12:15","lat":"-","long":"-","lai":2.448},"m2":{"file":"K1-P7-2","date":"20260805 10:14:16","lat":"-","long":"-","lai":1.963}},{"order":5,"actualDate":"2026-08-05","dap":45,"m1":{"file":"K1-P8-1","date":"20260805 09:51:23","lat":"-","long":"-","lai":3.162},"m2":{"file":"K1-P8-2","date":"20260805 10:04:38","lat":"-","long":"-","lai":2.506}}]},{"round":2,"targetLabel":"60 DAP","targetDate":"2026-08-20","points":[{"order":1,"actualDate":"2026-08-21","dap":61,"m1":{"file":"K1-P1-1","date":"20260821 11:49:47","lat":16.370965,"long":99.35611,"lai":2.535},"m2":{"file":"K1-P1-2","date":"20260821 11:49:52","lat":16.370962,"long":99.356103,"lai":2.558}},{"order":2,"actualDate":"2026-08-21","dap":61,"m1":{"file":"K1-P3-1","date":"20260821 11:49:27","lat":16.370964,"long":99.356674,"lai":3.074},"m2":{"file":"K1-P3-2","date":"20260821 11:49:33","lat":16.370969,"long":99.356685,"lai":3.039}},{"order":3,"actualDate":"2026-08-21","dap":61,"m1":{"file":"K1-P4-1","date":"20260821 11:49:04","lat":16.370733,"long":99.356398,"lai":2.109},"m2":{"file":"K1-P4-2","date":"20260821 11:49:13","lat":16.370726,"long":99.356394,"lai":1.636}},{"order":4,"actualDate":"2026-08-21","dap":61,"m1":{"file":"K1-P7-1","date":"20260821 11:48:41","lat":16.370681,"long":99.357047,"lai":3.114},"m2":{"file":"K1-P7-2","date":"20260821 11:48:48","lat":16.370677,"long":99.357055,"lai":3.287}},{"order":5,"actualDate":"2026-08-21","dap":61,"m1":{"file":"K1-P8-1","date":"20260821 11:47:46","lat":16.370743,"long":99.357275,"lai":3.124},"m2":{"file":"K1-P8-2","date":"20260821 11:48:23","lat":16.370739,"long":99.357286,"lai":2.722}}]},{"round":3,"targetLabel":"90 DAP","targetDate":"2026-08-20","points":[{"order":1,"actualDate":"2026-09-20","dap":91,"m1":{"file":"K1-P1-1","date":"20260920 11:15:48","lat":16.370964,"long":99.356105,"lai":2.098},"m2":{"file":"K1-P1-2","date":"20260920 11:16:00","lat":16.370978,"long":99.356091,"lai":1.717}},{"order":2,"actualDate":"2026-09-20","dap":91,"m1":{"file":"K1-P3-1","date":"20260920 11:16:39","lat":16.370988,"long":99.356668,"lai":2.137},"m2":{"file":"K1-P3-2","date":"20260920 11:16:45","lat":16.370997,"long":99.356649,"lai":1.939}},{"order":3,"actualDate":"2026-09-20","dap":91,"m1":{"file":"K1-P4-1","date":"20260920 11:17:02","lat":16.370738,"long":99.356387,"lai":2.136},"m2":{"file":"K1-P4-2","date":"20260920 11:17:10","lat":16.370741,"long":99.356389,"lai":1.34}},{"order":4,"actualDate":"2026-09-20","dap":91,"m1":{"file":"K1-P7-1","date":"20260920 11:17:24","lat":16.370701,"long":99.357027,"lai":2.622},"m2":{"file":"K1-P7-2","date":"20260920 11:17:35","lat":16.370703,"long":99.35702,"lai":2.199}},{"order":5,"actualDate":"2026-09-20","dap":91,"m1":{"file":"K1-P8-1","date":"20260920 14:55:21","lat":16.370751,"long":99.357271,"lai":2.091},"m2":{"file":"K1-P8-2","date":"20260920 11:18:19","lat":16.370761,"long":99.357263,"lai":1.821}}]}]},{"code":"2K","title":"แปลงมันสำปะหลัง พันธุ์ระยอง 5 คุณสำรวย  (2K)","province":"กำแพงเพชร","plantingDate":"2026-06-28","rounds":[{"round":1,"targetLabel":"1 MAP (30 DAP)","targetDate":"2026-07-28","points":[{"order":1,"actualDate":"2026-08-05","dap":38,"m1":{"file":"K2-P25-1","date":"20260805 11:45:38","lat":16.421713,"long":99.396125,"lai":0.03104},"m2":{"file":"K2-P25-2","date":"20260805 11:47:04","lat":16.421716,"long":99.396117,"lai":0.1278}},{"order":2,"actualDate":"2026-08-05","dap":38,"m1":{"file":"K2-P27-1","date":"20260805 11:59:38","lat":"-","long":"-","lai":0},"m2":{"file":"K2-P27-2","date":"20260805 12:02:34","lat":"-","long":"-","lai":0}},{"order":3,"actualDate":"2026-08-05","dap":38,"m1":{"file":"K2-P29-1","date":"20260805 12:06:00","lat":"-","long":"-","lai":0},"m2":{"file":"K2-P29-2","date":"20260805 12:09:19","lat":"-","long":"-","lai":0.08295}},{"order":4,"actualDate":"2026-08-05","dap":38,"m1":{"file":"K2-P32-1","date":"20260805 12:12:20","lat":"-","long":"-","lai":0},"m2":{"file":"K2-P32-2","date":"20260805 12:13:46","lat":"-","long":"-","lai":0.1743}},{"order":5,"actualDate":"2026-08-05","dap":38,"m1":{"file":"K2-P35-1","date":"20260805 12:17:22","lat":"-","long":"-","lai":0},"m2":{"file":"K2-P35-2","date":"20260805 12:19:28","lat":"-","long":"-","lai":0.07622}}]},{"round":"สำรอง","targetLabel":"ไปวัดแปลงข้าวโพดเลี้ยงสัตว์พอดีเลยแวะไปวัด","targetDate":"ไปวัดแปลงข้าวโพดเลี้ยงสัตว์พอดีเลยแวะไปวัด","points":[{"order":1,"actualDate":"2026-08-21","dap":54,"m1":{"file":"K2-P25-1","date":"20260821 15:05:45","lat":16.421665,"long":99.396096,"lai":0.8074},"m2":{"file":"K2-P25-2","date":"20260821 11:51:17","lat":16.421686,"long":99.396117,"lai":0.2086}},{"order":2,"actualDate":"2026-08-21","dap":54,"m1":{"file":"K2-P27-1","date":"20260821 11:51:29","lat":16.421336,"long":99.396422,"lai":1.815},"m2":{"file":"K2-P27-2","date":"20260821 11:51:36","lat":16.421319,"long":99.396424,"lai":0.8162}},{"order":3,"actualDate":"2026-08-21","dap":54,"m1":{"file":"K2-P29-1","date":"20260821 11:51:51","lat":16.421059,"long":99.396433,"lai":1.154},"m2":{"file":"K2-P29-2","date":"20260821 11:51:56","lat":16.421051,"long":99.396451,"lai":0.5519}},{"order":4,"actualDate":"2026-08-21","dap":54,"m1":{"file":"K2-P32-1","date":"20260821 11:52:13","lat":16.420834,"long":99.39651,"lai":1.073},"m2":{"file":"K2-P32-2","date":"20260821 11:52:18","lat":16.420831,"long":99.39651,"lai":0.3325}},{"order":5,"actualDate":"2026-08-21","dap":54,"m1":{"file":"K2-P35-1","date":"20260821 11:52:31","lat":16.420511,"long":99.396476,"lai":1.086},"m2":{"file":"K2-P35-2","date":"20260821 15:33:40","lat":16.420493,"long":99.396486,"lai":0.313}}]},{"round":2,"targetLabel":"3 MAP (90 DAP)","targetDate":"2026-09-28","points":[{"order":1,"actualDate":"2026-09-20","dap":84,"m1":{"file":"K2-P25-1","date":"20260920 10:05:57","lat":16.421716,"long":99.396138,"lai":1.657},"m2":{"file":"K2-P25-2","date":"20260920 10:06:22","lat":16.421737,"long":99.396127,"lai":0.6439}},{"order":2,"actualDate":"2026-09-20","dap":84,"m1":{"file":"K2-P27-1","date":"20260920 10:06:40","lat":16.421355,"long":99.396447,"lai":2.496},"m2":{"file":"K2-P27-2","date":"20260920 10:06:48","lat":16.421378,"long":99.396438,"lai":1.554}},{"order":3,"actualDate":"2026-09-20","dap":84,"m1":{"file":"K2-P29-1","date":"20260920 10:07:08","lat":16.421083,"long":99.396465,"lai":2.188},"m2":{"file":"K2-P29-2","date":"20260920 10:07:15","lat":16.421107,"long":99.396456,"lai":1.524}},{"order":4,"actualDate":"2026-09-20","dap":84,"m1":{"file":"K2-P32-1","date":"20260920 10:07:49","lat":16.420856,"long":99.39653,"lai":2.215},"m2":{"file":"K2-P32-2","date":"20260920 10:08:03","lat":16.420884,"long":99.396529,"lai":1.476}},{"order":5,"actualDate":"2026-09-20","dap":84,"m1":{"file":"K2-P35-1","date":"20260920 10:08:21","lat":16.42053,"long":99.396501,"lai":2.023},"m2":{"file":"K2-P35-2","date":"20260920 10:08:47","lat":16.42055,"long":99.396489,"lai":1.455}}]},{"round":3,"targetLabel":"6 MAP  (180 DAP)","targetDate":"2026-12-28","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":4,"targetLabel":"9 MAP  (270 DAP)","targetDate":"2027-03-28","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]}]}],"kanchanaburi":[{"code":"1M","title":"แปลงข้าวโพดเลี้ยงสัตว์ (1M)","province":"กาญจนบุรี","plantingDate":"2026-07-30","rounds":[{"round":1,"targetLabel":"30 DAP, 45 DAP","targetDate":"2026-08-29","points":[{"order":1,"actualDate":"2026-09-10","dap":33,"m1":{"file":"M1-P3-1","date":"20260910 09:28:52","lat":14.469086,"long":99.81331,"lai":2.325},"m2":{"file":"M1-P3-2","date":"20260910 09:29:01","lat":14.469085,"long":99.813327,"lai":2.026}},{"order":2,"actualDate":"2026-09-10","dap":33,"m1":{"file":"M1-P5-1","date":"20260910 09:29:20","lat":14.469171,"long":99.813909,"lai":1.911},"m2":{"file":"M1-P5-2","date":"20260910 09:29:27","lat":14.469171,"long":99.813924,"lai":1.362}},{"order":3,"actualDate":"2026-09-10","dap":33,"m1":{"file":"M1-P8-1","date":"20260910 09:29:57","lat":14.469119,"long":99.814771,"lai":1.951},"m2":{"file":"M1-P8-2","date":"20260910 09:30:06","lat":14.46913,"long":99.814764,"lai":1.397}},{"order":4,"actualDate":"2026-09-10","dap":33,"m1":{"file":"M1-P10-1","date":"20260910 09:30:19","lat":14.468898,"long":99.81364,"lai":2.091},"m2":{"file":"M1-P10-2","date":"20260910 09:30:25","lat":14.468883,"long":99.813655,"lai":1.832}},{"order":5,"actualDate":"2026-09-10","dap":33,"m1":{"file":"M1-P12-1","date":"20260910 09:31:25","lat":14.468833,"long":99.814135,"lai":1.709},"m2":{"file":"M1-P12-2","date":"20260910 09:31:31","lat":14.468829,"long":99.81415,"lai":1.277}}]},{"round":2,"targetLabel":"60 DAP","targetDate":"2026-09-28","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":3,"targetLabel":"90 DAP","targetDate":"2026-10-28","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]}]},{"code":"3C","title":"แปลงมันสำปะหลัง พันธุ์ระยอง 5 ชุดดิน 46 (3C)","province":"กาญจนบุรี","plantingDate":"2026-05-28","rounds":[{"round":1,"targetLabel":"3 MAP (90 DAP)","targetDate":"2026-06-28","points":[{"order":1,"actualDate":"2026-09-10","dap":105,"m1":{"file":"C3-P6-1","date":"20260910 08:07:14","lat":14.459577,"long":99.820607,"lai":1.407},"m2":{"file":"C3-P6-2","date":"20260910 08:08:12","lat":14.459562,"long":99.820593,"lai":1.897}},{"order":2,"actualDate":"2026-09-10","dap":105,"m1":{"file":"C3-P9-1","date":"20260910 08:08:45","lat":14.459665,"long":99.821424,"lai":1.691},"m2":{"file":"C3-P9-2","date":"20260910 08:08:52","lat":14.459652,"long":99.821405,"lai":1.382}},{"order":3,"actualDate":"2026-09-10","dap":105,"m1":{"file":"C3-P13-1","date":"20260910 08:09:12","lat":14.459449,"long":99.820843,"lai":3.034},"m2":{"file":"C3-P13-2","date":"20260910 08:09:20","lat":14.459439,"long":99.820825,"lai":3.914}},{"order":4,"actualDate":"2026-09-10","dap":105,"m1":{"file":"C3-P19-1","date":"20260910 08:09:38","lat":14.459131,"long":99.821162,"lai":1.242},"m2":{"file":"C3-P19-2","date":"20260910 08:09:45","lat":14.459118,"long":99.821147,"lai":1.51}},{"order":5,"actualDate":"2026-09-10","dap":105,"m1":{"file":"C3-P22-1","date":"20260910 08:10:05","lat":14.458881,"long":99.820795,"lai":1.041},"m2":{"file":"C3-P22-2","date":"20260910 08:15:02","lat":14.458876,"long":99.820778,"lai":1.162}}]},{"round":2,"targetLabel":"3 MAP (90 DAP)","targetDate":"2026-08-28","points":[{"order":1,"actualDate":"2026-09-08","dap":103,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":"2026-09-08","dap":103,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":"2026-09-08","dap":103,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":"2026-09-08","dap":103,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":"2026-09-08","dap":103,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":3,"targetLabel":"6 MAP  (180 DAP)","targetDate":"2026-11-28","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":4,"targetLabel":"9 MAP  (270 DAP)","targetDate":"2027-02-28","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]}]},{"code":"2M","title":"แปลงข้าวโพดเลี้ยงสัตว์ (2M)","province":"กาญจนบุรี","plantingDate":"2026-07-30","rounds":[{"round":1,"targetLabel":"30 DAP, 45 DAP","targetDate":"2026-08-29","points":[{"order":1,"actualDate":"2026-09-10","dap":44,"m1":{"file":"M2-P4-1","date":"20260910 10:31:49","lat":14.420585,"long":99.799522,"lai":1.702},"m2":{"file":"M2-P4-2","date":"20260910 10:31:53","lat":14.420578,"long":99.799543,"lai":1.692}},{"order":2,"actualDate":"2026-09-10","dap":44,"m1":{"file":"M2-P10-1","date":"20260910 10:32:04","lat":14.420277,"long":99.800284,"lai":2.42},"m2":{"file":"M2-P10-2","date":"20260910 10:32:09","lat":14.42028,"long":99.800294,"lai":1.985}},{"order":3,"actualDate":"2026-09-10","dap":44,"m1":{"file":"M2-P15-1","date":"20260910 10:32:22","lat":14.420038,"long":99.800849,"lai":2.589},"m2":{"file":"M2-P15-2","date":"20260910 10:32:28","lat":14.420041,"long":99.800859,"lai":2.738}},{"order":4,"actualDate":"2026-09-10","dap":44,"m1":{"file":"M2-P16-1","date":"20260910 10:33:26","lat":14.420033,"long":99.801155,"lai":2.517},"m2":{"file":"M2-P16-2","date":"20260910 10:59:55","lat":14.420036,"long":99.801154,"lai":2.619}},{"order":5,"actualDate":"2026-09-10","dap":44,"m1":{"file":"M2-P22-1","date":"20260910 10:33:45","lat":14.41974,"long":99.802002,"lai":3.074},"m2":{"file":"M2-P22-2","date":"20260910 10:34:00","lat":14.419753,"long":99.802022,"lai":2.674}}]},{"round":2,"targetLabel":"60 DAP","targetDate":"2026-09-28","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":3,"targetLabel":"90 DAP","targetDate":"2026-10-28","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]}]},{"code":"4C","title":"แปลงมันสำปะหลัง พันธุ์ Ku50 ชุดดิน 52 (4C)","province":"กาญจนบุรี","plantingDate":"2026-06-08","rounds":[{"round":1,"targetLabel":"3 MAP (90 DAP)","targetDate":"2026-07-08","points":[{"order":1,"actualDate":"2026-09-10","dap":94,"m1":{"file":"C4-P2-1","date":"20260910 11:27:51","lat":14.538938,"long":99.786097,"lai":0.5551},"m2":{"file":"C4-P2-2","date":"20260910 11:27:58","lat":14.53875,"long":99.786071,"lai":0.7888}},{"order":2,"actualDate":"2026-09-10","dap":94,"m1":{"file":"C4-P3-1","date":"20260910 11:28:25","lat":14.538862,"long":99.786303,"lai":1.364},"m2":{"file":"C4-P3-2","date":"20260910 11:28:29","lat":14.538844,"long":99.786305,"lai":0.7704}},{"order":3,"actualDate":"2026-09-10","dap":94,"m1":{"file":"C4-P4-1","date":"20260910 11:28:09","lat":14.538602,"long":99.786033,"lai":1.48},"m2":{"file":"C4-P4-2","date":"20260910 11:28:16","lat":null,"long":null,"lai":0}},{"order":4,"actualDate":"2026-09-10","dap":94,"m1":{"file":"C4-P8-1","date":"20260910 11:28:47","lat":null,"long":null,"lai":0},"m2":{"file":"C4-P8-2","date":"20260910 11:28:52","lat":14.538331,"long":99.786117,"lai":1.199}},{"order":5,"actualDate":"2026-09-10","dap":94,"m1":{"file":"C4-P9-1","date":"20260910 11:29:02","lat":14.538381,"long":99.786228,"lai":1.414},"m2":{"file":"C4-P9-2","date":"20260910 11:29:07","lat":14.538391,"long":99.786346,"lai":1.075}}]},{"round":2,"targetLabel":"3 MAP (90 DAP)","targetDate":"2026-09-28","points":[{"order":1,"actualDate":"2026-09-08","dap":92,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":"2026-09-08","dap":92,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":"2026-09-08","dap":92,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":"2026-09-08","dap":92,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":"2026-09-08","dap":92,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":3,"targetLabel":"6 MAP  (180 DAP)","targetDate":"2026-12-08","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":4,"targetLabel":"9 MAP  (270 DAP)","targetDate":"2027-03-08","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]}]},{"code":"5C","title":"แปลงมันสำปะหลัง พันธุ์ระยอง 5 ชุดดิน 40 (5C)","province":"กาญจนบุรี","plantingDate":"2026-06-03","rounds":[{"round":1,"targetLabel":"3 MAP (90 DAP)","targetDate":"2026-07-03","points":[{"order":1,"actualDate":"2026-09-10","dap":99,"m1":{"file":"C5-P2-1","date":"20260910 14:41:17","lat":14.493637,"long":99.622678,"lai":0.7131},"m2":{"file":"C5-P2-2","date":"20260910 14:41:30","lat":14.493624,"long":99.622687,"lai":0.337}},{"order":2,"actualDate":"2026-09-10","dap":99,"m1":{"file":"C5-P6-1","date":"20260910 14:42:11","lat":14.493366,"long":99.622991,"lai":0.3922},"m2":{"file":"C5-P6-2","date":"20260910 14:42:22","lat":14.493354,"long":99.623006,"lai":0}},{"order":3,"actualDate":"2026-09-10","dap":99,"m1":{"file":"C5-P7-1","date":"20260910 14:42:41","lat":14.493215,"long":99.623237,"lai":1.765},"m2":{"file":"C5-P7-2","date":"20260910 14:42:48","lat":14.493197,"long":99.623246,"lai":0.3713}},{"order":4,"actualDate":"2026-09-10","dap":99,"m1":{"file":"C5-P11-1","date":"20260910 15:37:49","lat":14.493024,"long":99.623602,"lai":0.6207},"m2":{"file":"C5-P11-2","date":"20260910 15:37:54","lat":14.493022,"long":99.623598,"lai":0.3062}},{"order":5,"actualDate":"2026-09-10","dap":99,"m1":{"file":"C5-P12-1","date":"20260910 14:44:16","lat":14.493033,"long":99.623842,"lai":0.4934},"m2":{"file":"C5-P12-2","date":"20260910 14:44:23","lat":14.493019,"long":99.623851,"lai":0.4994}}]},{"round":2,"targetLabel":"3 MAP (90 DAP)","targetDate":"2026-09-03","points":[{"order":1,"actualDate":"2026-09-08","dap":97,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":"2026-09-08","dap":97,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":"2026-09-08","dap":97,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":"2026-09-08","dap":97,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":"2026-09-08","dap":97,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":3,"targetLabel":"6 MAP  (180 DAP)","targetDate":"2026-12-03","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":4,"targetLabel":"9 MAP  (270 DAP)","targetDate":"2027-03-03","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]}]},{"code":"6C","title":"แปลงมันสำปะหลัง พันธุ์ Ku50 ชุดดิน 40 (6C)","province":"กาญจนบุรี","plantingDate":"2026-05-14","rounds":[{"round":1,"targetLabel":"3 MAP (90 DAP)","targetDate":"2026-06-14","points":[{"order":1,"actualDate":"2026-09-10","dap":99,"m1":{"file":"C6-P3-1","date":"20260910 13:58:03","lat":14.48326,"long":99.687533,"lai":1.697},"m2":{"file":"C6-P3-2","date":"20260910 13:58:24","lat":14.483269,"long":99.687532,"lai":1.108}},{"order":2,"actualDate":"2026-09-10","dap":99,"m1":{"file":"C6-P9-1","date":"20260910 13:58:51","lat":14.483076,"long":99.687248,"lai":2.226},"m2":{"file":"C6-P9-2","date":"20260910 13:59:01","lat":14.483081,"long":99.687239,"lai":0.9544}},{"order":3,"actualDate":"2026-09-10","dap":99,"m1":{"file":"C6-P11-1","date":"20260910 13:59:34","lat":14.483038,"long":99.687855,"lai":1.67},"m2":{"file":"C6-P11-2","date":"20260910 13:59:44","lat":14.483055,"long":99.68785,"lai":0.7846}},{"order":4,"actualDate":"2026-09-10","dap":99,"m1":{"file":"C6-P13-1","date":"20260910 14:00:12","lat":14.483065,"long":99.688409,"lai":1.049},"m2":{"file":"C6-P13-2","date":"20260910 14:00:23","lat":14.483054,"long":99.688387,"lai":0.7383}},{"order":5,"actualDate":"2026-09-10","dap":99,"m1":{"file":"C6-P14-1","date":"20260910 14:00:38","lat":14.483039,"long":99.688644,"lai":1.715},"m2":{"file":"C6-P14-2","date":"20260910 14:32:22","lat":14.483056,"long":99.68864,"lai":1.102}}]},{"round":2,"targetLabel":"3 MAP (90 DAP)","targetDate":"2026-08-14","points":[{"order":1,"actualDate":"2026-09-08","dap":117,"m1":{"file":"6-P14-1","date":"20260807 10:33:09","lat":14.486634,"long":99.689038,"lai":0.1992},"m2":{"file":"6-P14-2","date":"20260807 10:55:01","lat":"-","long":"-","lai":0.5446}},{"order":2,"actualDate":"2026-09-08","dap":117,"m1":{"file":"6-P15-1","date":"20260807 08:43:28","lat":14.486642,"long":99.689444,"lai":0.4795},"m2":{"file":"6-P15-2","date":"20260807 08:43:38","lat":14.486624,"long":99.689429,"lai":0.7508}},{"order":3,"actualDate":"2026-09-08","dap":117,"m1":{"file":"6-P16-1","date":"20260807 08:43:05","lat":14.486599,"long":99.689553,"lai":0.6009},"m2":{"file":"6-P16-2","date":"20260807 08:43:12","lat":14.486577,"long":99.689538,"lai":1.413}},{"order":4,"actualDate":"2026-09-08","dap":117,"m1":{"file":"6-P17-1","date":"20260807 08:42:34","lat":14.486706,"long":99.689731,"lai":0.1291},"m2":{"file":"6-P17-2","date":"20260807 08:42:42","lat":14.486682,"long":99.689727,"lai":0.1965}},{"order":5,"actualDate":"2026-09-08","dap":117,"m1":{"file":"6-P18-1","date":"20260807 08:42:08","lat":14.486752,"long":99.690131,"lai":0.2048},"m2":{"file":"6-P18-2","date":"20260807 08:42:16","lat":14.486735,"long":99.690118,"lai":0.8514}}]},{"round":3,"targetLabel":"6 MAP  (180 DAP)","targetDate":"2026-11-14","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]},{"round":4,"targetLabel":"9 MAP  (270 DAP)","targetDate":"2027-02-14","points":[{"order":1,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":2,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":3,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":4,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}},{"order":5,"actualDate":null,"dap":null,"m1":{"file":null,"date":null,"lat":null,"long":null,"lai":null},"m2":{"file":null,"date":null,"lat":null,"long":null,"lai":null}}]}]}]},"editLog":[{"at":"2026-09-22T17:47:24.679896","user":"นำเข้าข้อมูล","description":"อัปเดตข้อมูลจากไฟล์ Data_MoistECdencityLAI_22-9-69.xlsx (อัปโหลดใหม่): เพิ่มรอบตรวจวัดความชื้นรอบล่าสุดของแปลง 1k (21 ก.ย. 69)"},{"at":"2026-09-22T16:34:34.594095","user":"นำเข้าข้อมูล","description":"อัปเดตข้อมูลจากไฟล์ Data_MoistECdencityLAI_22-9-69.xlsx: เพิ่มรอบตรวจวัดความชื้น/EC/ความหนาแน่น และ LAI ใหม่ทุกแปลง, เพิ่มข้อมูลรอบแรกของแปลง 3C/4C/5C ที่เพิ่งเริ่มเก็บตัวอย่าง, และปรับแปลงที่ใช้งานจริงของรหัส 2M ตามข้อมูลภาคสนามล่าสุด"}],"mapPoints":{"1k":{"province":"กำแพงเพชร","center":{"lat":16.370814,"long":99.35672},"points":[{"code":"P_01","lat":16.37098,"long":99.35615},{"code":"P_03","lat":16.37097,"long":99.35673},{"code":"P_04","lat":16.37071,"long":99.35644},{"code":"P_07","lat":16.3707,"long":99.357},{"code":"P_08","lat":16.37071,"long":99.35728}]},"2k":{"province":"กำแพงเพชร","center":{"lat":16.421076,"long":99.396376},"points":[{"code":"P_25","lat":16.42162,"long":99.39615},{"code":"P_27","lat":16.42135,"long":99.39644},{"code":"P_29","lat":16.42108,"long":99.39643},{"code":"P_32","lat":16.4208,"long":99.39643},{"code":"P_35","lat":16.42053,"long":99.39643}]},"1M":{"province":"กาญจนบุรี","center":{"lat":14.46901,"long":99.813956},"points":[{"code":"P_03","lat":14.46912,"long":99.81334},{"code":"P_05","lat":14.46913,"long":99.8139},{"code":"P_08","lat":14.46912,"long":99.81474},{"code":"P_10","lat":14.46884,"long":99.81362},{"code":"P_12","lat":14.46884,"long":99.81418}]},"2M":{"province":"กาญจนบุรี","center":{"lat":14.516087,"long":99.760053},"points":[{"code":"P_01","lat":14.51649,"long":99.760055},{"code":"P_02","lat":14.51623,"long":99.760057},{"code":"P_03","lat":14.51595,"long":99.760051},{"code":"P_04","lat":14.51568,"long":99.76005}]},"3C":{"province":"กาญจนบุรี","center":{"lat":14.459274,"long":99.82093},"points":[{"code":"P_06","lat":14.45959,"long":99.82054},{"code":"P_09","lat":14.4596,"long":99.82138},{"code":"P_13","lat":14.45933,"long":99.82081},{"code":"P_19","lat":14.45906,"long":99.8211},{"code":"P_22","lat":14.45879,"long":99.82082}]},"4C":{"province":"กาญจนบุรี","center":{"lat":14.538588,"long":99.786142},"points":[{"code":"P_02","lat":14.53891,"long":99.78603},{"code":"P_04","lat":14.53864,"long":99.78603},{"code":"P_05","lat":14.53864,"long":99.78631},{"code":"P_08","lat":14.53837,"long":99.78603},{"code":"P_09","lat":14.53838,"long":99.78631}]},"5C":{"province":"กาญจนบุรี","center":{"lat":14.493242,"long":99.623236},"points":[{"code":"P_02","lat":14.49357,"long":99.62273},{"code":"P_05","lat":14.4933,"long":99.62273},{"code":"P_07","lat":14.49329,"long":99.62329},{"code":"P_11","lat":14.49303,"long":99.62357},{"code":"P_12","lat":14.49302,"long":99.62386}]},"6C":{"province":"กาญจนบุรี","center":{"lat":14.486594,"long":99.689752},"points":[{"code":"P_14","lat":14.4866,"long":99.68897},{"code":"P_16","lat":14.48659,"long":99.68953},{"code":"P_17","lat":14.4866,"long":99.68981},{"code":"P_18","lat":14.48659,"long":99.69009},{"code":"P_19","lat":14.48659,"long":99.69036}]}},"satelliteSchedule":[{"id":1,"intervalDays":10,"anchorDate":"2026-08-16"},{"id":2,"intervalDays":10,"anchorDate":"2026-08-21"},{"id":3,"intervalDays":16,"anchorDate":"2026-08-29"},{"id":4,"intervalDays":16,"anchorDate":"2026-08-21"}]};
 
 /* ============================================================
    PLOT PHOTOS — field photos from รายงานการตรวจวัดข้อมูลภาคสนาม.docx,
@@ -354,10 +368,10 @@ function rgbToHex(rgb) {
   );
 }
 function moistureColor(v) {
-  if (v === null || v === undefined) return "#E4D9BC";
+  if (v === null || v === undefined) return "#eef0f4";
   const t = Math.max(0, Math.min(1, v / 32));
-  const c1 = hexToRgb("#EAD9AF");
-  const c2 = hexToRgb("#57371F");
+  const c1 = hexToRgb("#e0e7ff");
+  const c2 = hexToRgb("#4338ca");
   return rgbToHex([lerp(c1[0], c2[0], t), lerp(c1[1], c2[1], t), lerp(c1[2], c2[2], t)]);
 }
 
@@ -818,6 +832,114 @@ function MoistureSatelliteBanner({ data, onOpenSoil }) {
   );
 }
 
+function StatusDonut({ data }) {
+  const counts = useMemo(() => {
+    let corn = 0,
+      cassava = 0,
+      notActive = 0,
+      totalRounds = 0;
+    data.soil.forEach((p) => {
+      if (!p.active) {
+        notActive++;
+        return;
+      }
+      totalRounds += p.rounds.length;
+      const k = cropKind(p.name);
+      if (k === "corn") corn++;
+      else cassava++;
+    });
+    return { corn, cassava, notActive, totalRounds, total: data.soil.length };
+  }, [data]);
+
+  const segs = [
+    { label: "ข้าวโพด", value: counts.corn, color: "var(--gold)" },
+    { label: "มันสำปะหลัง", value: counts.cassava, color: "var(--moss)" },
+    { label: "ไม่ใช้งาน", value: counts.notActive, color: "var(--line-strong)" },
+  ].filter((s) => s.value > 0);
+  const total = segs.reduce((a, s) => a + s.value, 0) || 1;
+  const R = 62;
+  const C = 2 * Math.PI * R;
+  let offset = 0;
+
+  return (
+    <div className="stat-card stat-card-donut">
+      <div className="stat-card-head">
+        <h3>แปลงทดลองทั้งหมด</h3>
+      </div>
+      <div className="donut-wrap">
+        <svg viewBox="0 0 160 160" width="150" height="150">
+          <g transform="translate(80,80) rotate(-90)">
+            <circle r={R} fill="none" stroke="var(--surface-2)" strokeWidth="18" />
+            {segs.map((s, i) => {
+              const frac = s.value / total;
+              const dash = frac * C;
+              const node = (
+                <circle
+                  key={i}
+                  r={R}
+                  fill="none"
+                  stroke={s.color}
+                  strokeWidth="18"
+                  strokeDasharray={`${dash} ${C - dash}`}
+                  strokeDashoffset={-offset}
+                />
+              );
+              offset += dash;
+              return node;
+            })}
+          </g>
+        </svg>
+        <div className="donut-center">
+          <div className="donut-center-num">{counts.total}</div>
+          <div className="donut-center-label">แปลง</div>
+        </div>
+      </div>
+      <div className="donut-legend">
+        {segs.map((s, i) => (
+          <div key={i} className="donut-legend-item">
+            <span className="donut-legend-dot" style={{ background: s.color }} />
+            {s.label} <b>{s.value}</b>
+          </div>
+        ))}
+        <div className="donut-legend-item donut-legend-total">
+          รอบตรวจวัดสะสม <b>{counts.totalRounds}</b> รอบ
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function RoundsBarList({ data }) {
+  const rows = useMemo(() => {
+    return data.soil
+      .filter((p) => p.active)
+      .map((p) => ({ id: p.id, name: p.name, rounds: p.rounds.length, kind: cropKind(p.name) }))
+      .sort((a, b) => b.rounds - a.rounds);
+  }, [data]);
+  const max = Math.max(...rows.map((r) => r.rounds), 1);
+  return (
+    <div className="stat-card stat-card-bars">
+      <div className="stat-card-head">
+        <h3>รอบตรวจวัดสะสมต่อแปลง</h3>
+      </div>
+      <div className="bar-list">
+        {rows.map((r) => (
+          <div key={r.id} className="bar-list-row">
+            <span className="bar-list-code">{r.id}</span>
+            <div className="bar-list-track">
+              <div
+                className="bar-list-fill"
+                style={{ width: `${(r.rounds / max) * 100}%`, background: CROP_MARKER_COLOR[r.kind] }}
+              />
+            </div>
+            <span className="bar-list-value">{r.rounds}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 function Overview({ data, search, onOpenSoil, onOpenLai }) {
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();
@@ -836,6 +958,10 @@ function Overview({ data, search, onOpenSoil, onOpenLai }) {
 
   return (
     <div className="overview">
+      <div className="stat-row">
+        <StatusDonut data={data} />
+        <RoundsBarList data={data} />
+      </div>
       <MoistureSatelliteBanner data={data} onOpenSoil={onOpenSoil} />
       <SatelliteBanner data={data} />
       <ReminderBanner data={data} onOpenLai={onOpenLai} />
@@ -1463,7 +1589,7 @@ function cropKind(name) {
   if (n.includes("มัน")) return "cassava";
   return "other";
 }
-const CROP_MARKER_COLOR = { corn: "#B3822B", cassava: "#55693A", other: "#78694F" };
+const CROP_MARKER_COLOR = { corn: "#d97706", cassava: "#15803d", other: "#5b6272" };
 // Two free, no-API-key basemaps: OpenStreetMap (street) and Esri World Imagery (satellite/aerial).
 const BASE_LAYERS = {
   street: {
@@ -1940,7 +2066,7 @@ function HistoryPanel({ editLog, onClose }) {
 /* ============================================================
    Cross-plot comparison view
    ============================================================ */
-const PLOT_LINE_COLORS = ["#A24F2C", "#55693A", "#B3822B", "#2F6FA6", "#7C3A1F", "#8A6D9E", "#3F8E82", "#B3502F"];
+const PLOT_LINE_COLORS = ["#4f46e5", "#15803d", "#d97706", "#0284c7", "#db2777", "#7c3aed", "#0d9488", "#dc2626"];
 
 function CompareView({ data }) {
   const [cropTab, setCropTab] = useState("corn");
@@ -2015,6 +2141,7 @@ function App() {
 
   const [saveStatus, setSaveStatus] = useState("idle");
   const [resetConfirm, setResetConfirm] = useState(false);
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
   const saveTimer = useRef(null);
   const pendingPin = useRef("");
   const editorNameRef = useRef("");
@@ -2203,17 +2330,146 @@ function App() {
     { key: "kanchanaburi", label: "กาญจนบุรี" },
   ];
 
+  const NAV_ITEMS = [
+    { key: "overview", label: "ภาพรวม", icon: <Layers size={16} />, chip: "chip-pink" },
+    { key: "soil", label: "ดินและความชื้น", icon: <Droplets size={16} />, chip: "chip-indigo" },
+    { key: "lai", label: "LAI (ดัชนีพื้นที่ใบ)", icon: <Leaf size={16} />, chip: "chip-green" },
+    { key: "map", label: "แผนที่", icon: <MapPin size={16} />, chip: "chip-sky" },
+    { key: "compare", label: "เปรียบเทียบ", icon: <BarChart2 size={16} />, chip: "chip-amber" },
+  ];
+
+  const banners = (
+    <>
+      {ownerUnlocked ? (
+        <div className="owner-banner">
+          คุณกำลังอยู่ในโหมดแก้ไข การเปลี่ยนแปลงจะถูกบันทึกไว้ใน<strong>เบราว์เซอร์นี้</strong>ทันที (ไม่ซิงก์ไปยังอุปกรณ์อื่นหรือคนอื่นที่เปิดไฟล์นี้)
+          {resetConfirm ? (
+            <span className="reset-confirm">
+              ยืนยันรีเซ็ตข้อมูลทั้งหมดกลับเป็นค่าเริ่มต้นจากไฟล์ต้นฉบับ?
+              <button className="btn-mini btn-mini-danger" onClick={handleReset}>
+                ยืนยัน
+              </button>
+              <button className="btn-mini" onClick={() => setResetConfirm(false)}>
+                ยกเลิก
+              </button>
+            </span>
+          ) : (
+            <button className="link-btn" onClick={() => setResetConfirm(true)}>
+              <RotateCcw size={12} /> รีเซ็ตเป็นค่าเริ่มต้น
+            </button>
+          )}
+        </div>
+      ) : null}
+      {pinSyncStatus === "error" && ownerUnlocked ? (
+        <div className="owner-banner owner-banner-warn">
+          ปลดล็อกโหมดเจ้าของให้แล้ว แต่บันทึกรหัสผ่านลงเบราว์เซอร์นี้ไม่สำเร็จ (อาจเป็นเพราะเปิดในโหมดส่วนตัวหรือพื้นที่จัดเก็บเต็ม) —
+          รหัสผ่านนี้จะใช้ได้เฉพาะตอนนี้เท่านั้น รีเฟรชหน้าใหม่อาจต้องตั้งรหัสผ่านอีกครั้ง
+          <button
+            className="link-btn"
+            onClick={async () => {
+              setPinSyncStatus("idle");
+              const result = await setOwnerPinWithRetry(pendingPin.current || "");
+              setPinSyncStatus(result.ok ? "saved" : "error");
+            }}
+          >
+            <RotateCcw size={12} /> ลองบันทึกอีกครั้ง
+          </button>
+        </div>
+      ) : null}
+    </>
+  );
+
   return (
     <div className="app-root">
       <style>{STYLES}</style>
 
-      <header className="app-header">
-        <div className="app-header-top">
-          <div>
-            <div className="app-eyebrow">สมุดบันทึกแปลงทดลอง · กำแพงเพชร–กาญจนบุรี</div>
-            <h1 className="app-title">ความชื้นดิน · EC · ความหนาแน่น · LAI</h1>
+      <div className="app-shell">
+        <aside className={`sidebar ${sidebarCollapsed ? "sidebar-collapsed" : ""}`}>
+          <div className="sidebar-brand">
+            <div className="sidebar-brand-icon">
+              <Droplets size={18} />
+            </div>
+            <div className="sidebar-brand-text">
+              <div className="sidebar-brand-title">สมุดบันทึกแปลง</div>
+              <div className="sidebar-brand-sub">กำแพงเพชร–กาญจนบุรี</div>
+            </div>
           </div>
-          <div className="app-header-actions">
+          <nav className="sidebar-nav">
+            {NAV_ITEMS.map((item) => (
+              <div key={item.key} className="sidebar-nav-group">
+                <button
+                  className={`sidebar-nav-item ${tab === item.key ? "sidebar-nav-item-active" : ""}`}
+                  onClick={() => setTab(item.key)}
+                >
+                  <span className={`sidebar-nav-icon ${item.chip}`}>{item.icon}</span>
+                  <span className="sidebar-nav-label">{item.label}</span>
+                </button>
+                {item.key === "soil" && tab === "soil" ? (
+                  <div className="sidebar-sublist">
+                    {["กำแพงเพชร", "กาญจนบุรี"].map((prov) => (
+                      <div key={prov} className="sidebar-sub-group">
+                        <div className="sidebar-sub-group-label">{prov}</div>
+                        {data.soil
+                          .filter((p) => p.province === prov)
+                          .map((p) => (
+                            <button
+                              key={p.id}
+                              className={`sidebar-sub-item ${selectedSoilId === p.id ? "sidebar-sub-item-active" : ""} ${
+                                !p.active ? "sidebar-sub-item-muted" : ""
+                              }`}
+                              onClick={() => setSelectedSoilId(p.id)}
+                            >
+                              <span className="sidebar-sub-item-code">{p.id}</span>
+                              <span className="sidebar-sub-item-name">{p.name}</span>
+                            </button>
+                          ))}
+                      </div>
+                    ))}
+                  </div>
+                ) : null}
+                {item.key === "lai" && tab === "lai" ? (
+                  <div className="sidebar-sublist">
+                    {laiGroups.map((g) => (
+                      <div key={g.key} className="sidebar-sub-group">
+                        <div className="sidebar-sub-group-label">{g.label}</div>
+                        {(data.lai[g.key] || []).map((p) => (
+                          <button
+                            key={p.code}
+                            className={`sidebar-sub-item ${
+                              selectedLai && selectedLai.group === g.key && selectedLai.code === p.code
+                                ? "sidebar-sub-item-active"
+                                : ""
+                            }`}
+                            onClick={() => setSelectedLai({ group: g.key, code: p.code })}
+                          >
+                            <span className="sidebar-sub-item-code">{p.code}</span>
+                            <span className="sidebar-sub-item-name">{p.title}</span>
+                          </button>
+                        ))}
+                      </div>
+                    ))}
+                  </div>
+                ) : null}
+              </div>
+            ))}
+          </nav>
+        </aside>
+
+        <div className="main-col">
+          <div className="topbar">
+            <button className="topbar-menu-btn" onClick={() => setSidebarCollapsed((v) => !v)} title="ย่อ/ขยายเมนู">
+              <Menu size={18} />
+            </button>
+            <div className="topbar-search">
+              <Search size={14} />
+              <input
+                type="text"
+                placeholder="ค้นหาแปลง, พืช, เนื้อดิน…"
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+              />
+            </div>
+            <div className="topbar-spacer" />
             <span className={`save-indicator save-${saveStatus}`}>
               {saveStatus === "saving" ? "กำลังบันทึก…" : saveStatus === "saved" ? "บันทึกแล้ว" : saveStatus === "error" ? "บันทึกไม่สำเร็จ" : ""}
             </span>
@@ -2232,141 +2488,42 @@ function App() {
               {ownerUnlocked ? "โหมดเจ้าของ: ปลดล็อกแล้ว" : hasPin === null ? "กำลังตรวจสอบ…" : "โหมดเจ้าของ"}
             </button>
           </div>
+
+          <div className="main-scroll">
+            {banners}
+
+            <main className="app-main">
+              {tab === "overview" ? (
+                <Overview data={data} search={search} onOpenSoil={openSoil} onOpenLai={openLai} />
+              ) : null}
+
+              {tab === "soil" ? (
+                <div className="detail-content detail-content-full">
+                  {selectedSoilId ? (
+                    <SoilDetail data={data} plotId={selectedSoilId} editable={ownerUnlocked} onUpdate={persist} />
+                  ) : (
+                    <div className="empty-state">เลือกแปลงจากเมนูด้านซ้ายเพื่อดูรายละเอียด</div>
+                  )}
+                </div>
+              ) : null}
+
+              {tab === "lai" ? (
+                <div className="detail-content detail-content-full">
+                  {selectedLai ? (
+                    <LaiDetail data={data} group={selectedLai.group} code={selectedLai.code} editable={ownerUnlocked} onUpdate={persist} />
+                  ) : (
+                    <div className="empty-state">เลือกแปลงจากเมนูด้านซ้ายเพื่อดูรายละเอียด</div>
+                  )}
+                </div>
+              ) : null}
+
+              {tab === "map" ? <MapView data={data} editable={ownerUnlocked} onUpdate={persist} /> : null}
+
+              {tab === "compare" ? <CompareView data={data} /> : null}
+            </main>
+          </div>
         </div>
-        {ownerUnlocked ? (
-          <div className="owner-banner">
-            คุณกำลังอยู่ในโหมดแก้ไข การเปลี่ยนแปลงจะถูกบันทึกไว้ใน<strong>เบราว์เซอร์นี้</strong>ทันที (ไม่ซิงก์ไปยังอุปกรณ์อื่นหรือคนอื่นที่เปิดไฟล์นี้)
-            {resetConfirm ? (
-              <span className="reset-confirm">
-                ยืนยันรีเซ็ตข้อมูลทั้งหมดกลับเป็นค่าเริ่มต้นจากไฟล์ต้นฉบับ?
-                <button className="btn-mini btn-mini-danger" onClick={handleReset}>
-                  ยืนยัน
-                </button>
-                <button className="btn-mini" onClick={() => setResetConfirm(false)}>
-                  ยกเลิก
-                </button>
-              </span>
-            ) : (
-              <button className="link-btn" onClick={() => setResetConfirm(true)}>
-                <RotateCcw size={12} /> รีเซ็ตเป็นค่าเริ่มต้น
-              </button>
-            )}
-          </div>
-        ) : null}
-        {pinSyncStatus === "error" && ownerUnlocked ? (
-          <div className="owner-banner owner-banner-warn">
-            ปลดล็อกโหมดเจ้าของให้แล้ว แต่บันทึกรหัสผ่านลงเบราว์เซอร์นี้ไม่สำเร็จ (อาจเป็นเพราะเปิดในโหมดส่วนตัวหรือพื้นที่จัดเก็บเต็ม) —
-            รหัสผ่านนี้จะใช้ได้เฉพาะตอนนี้เท่านั้น รีเฟรชหน้าใหม่อาจต้องตั้งรหัสผ่านอีกครั้ง
-            <button
-              className="link-btn"
-              onClick={async () => {
-                setPinSyncStatus("idle");
-                const result = await setOwnerPinWithRetry(pendingPin.current || "");
-                setPinSyncStatus(result.ok ? "saved" : "error");
-              }}
-            >
-              <RotateCcw size={12} /> ลองบันทึกอีกครั้ง
-            </button>
-          </div>
-        ) : null}
-
-        <nav className="tab-row">
-          <button className={`tab-btn ${tab === "overview" ? "tab-btn-active" : ""}`} onClick={() => setTab("overview")}>
-            ภาพรวม
-          </button>
-          <button className={`tab-btn ${tab === "soil" ? "tab-btn-active" : ""}`} onClick={() => setTab("soil")}>
-            <Droplets size={13} /> ดินและความชื้น
-          </button>
-          <button className={`tab-btn ${tab === "lai" ? "tab-btn-active" : ""}`} onClick={() => setTab("lai")}>
-            <Leaf size={13} /> LAI (ดัชนีพื้นที่ใบ)
-          </button>
-          <button className={`tab-btn ${tab === "map" ? "tab-btn-active" : ""}`} onClick={() => setTab("map")}>
-            <MapPin size={13} /> แผนที่
-          </button>
-          <button className={`tab-btn ${tab === "compare" ? "tab-btn-active" : ""}`} onClick={() => setTab("compare")}>
-            เปรียบเทียบ
-          </button>
-          {tab === "overview" ? (
-            <div className="search-box">
-              <Search size={14} />
-              <input
-                type="text"
-                placeholder="ค้นหาแปลง, พืช, เนื้อดิน…"
-                value={search}
-                onChange={(e) => setSearch(e.target.value)}
-              />
-            </div>
-          ) : null}
-        </nav>
-      </header>
-
-      <main className="app-main">
-        {tab === "overview" ? (
-          <Overview data={data} search={search} onOpenSoil={openSoil} onOpenLai={openLai} />
-        ) : null}
-
-        {tab === "soil" ? (
-          <div className="detail-layout">
-            <aside className="side-rail">
-              {["กำแพงเพชร", "กาญจนบุรี"].map((prov) => (
-                <div key={prov} className="side-group">
-                  <div className="side-group-label">{prov}</div>
-                  {data.soil
-                    .filter((p) => p.province === prov)
-                    .map((p) => (
-                      <button
-                        key={p.id}
-                        className={`side-item ${selectedSoilId === p.id ? "side-item-active" : ""} ${!p.active ? "side-item-muted" : ""}`}
-                        onClick={() => setSelectedSoilId(p.id)}
-                      >
-                        <span className="side-item-code">{p.id}</span>
-                        <span className="side-item-name">{p.name}</span>
-                      </button>
-                    ))}
-                </div>
-              ))}
-            </aside>
-            <div className="detail-content">
-              {selectedSoilId ? (
-                <SoilDetail data={data} plotId={selectedSoilId} editable={ownerUnlocked} onUpdate={persist} />
-              ) : null}
-            </div>
-          </div>
-        ) : null}
-
-        {tab === "lai" ? (
-          <div className="detail-layout">
-            <aside className="side-rail">
-              {laiGroups.map((g) => (
-                <div key={g.key} className="side-group">
-                  <div className="side-group-label">{g.label}</div>
-                  {(data.lai[g.key] || []).map((p) => (
-                    <button
-                      key={p.code}
-                      className={`side-item ${
-                        selectedLai && selectedLai.group === g.key && selectedLai.code === p.code ? "side-item-active" : ""
-                      }`}
-                      onClick={() => setSelectedLai({ group: g.key, code: p.code })}
-                    >
-                      <span className="side-item-code">{p.code}</span>
-                      <span className="side-item-name">{p.title}</span>
-                    </button>
-                  ))}
-                </div>
-              ))}
-            </aside>
-            <div className="detail-content">
-              {selectedLai ? (
-                <LaiDetail data={data} group={selectedLai.group} code={selectedLai.code} editable={ownerUnlocked} onUpdate={persist} />
-              ) : null}
-            </div>
-          </div>
-        ) : null}
-
-        {tab === "map" ? <MapView data={data} editable={ownerUnlocked} onUpdate={persist} /> : null}
-
-        {tab === "compare" ? <CompareView data={data} /> : null}
-      </main>
+      </div>
 
       {gateMode ? (
         <OwnerGateModal
@@ -2392,23 +2549,23 @@ function App() {
    Styles
    ============================================================ */
 const STYLES = `
-@import url('https://fonts.googleapis.com/css2?family=Taviraj:wght@400;500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
 
 .app-root {
-  --bg: #ede6d1;
-  --surface: #fbf8ee;
-  --surface-2: #f4eeda;
-  --ink: #2a2318;
-  --ink-soft: #78694f;
-  --line: #ddd0aa;
-  --line-strong: #c6b787;
-  --clay: #a24f2c;
-  --clay-dark: #7c3a1f;
-  --moss: #55693a;
-  --moss-light: #7c9459;
-  --gold: #b3822b;
-  --rust: #a2402e;
-  --focus: #2f6fa6;
+  --bg: #f7f8fa;
+  --surface: #ffffff;
+  --surface-2: #eef0f4;
+  --ink: #1a1d24;
+  --ink-soft: #5b6272;
+  --line: #e2e5ea;
+  --line-strong: #c9ced8;
+  --clay: #4f46e5;
+  --clay-dark: #4338ca;
+  --moss: #15803d;
+  --moss-light: #22c55e;
+  --gold: #d97706;
+  --rust: #dc2626;
+  --focus: #0284c7;
 
   background: var(--bg);
   color: var(--ink);
@@ -2451,7 +2608,7 @@ const STYLES = `
   margin-bottom: 4px;
 }
 .app-title {
-  font-family: 'Taviraj', serif;
+  font-family: 'Kanit', sans-serif;
   font-weight: 600;
   font-size: 26px;
   margin: 0;
@@ -2489,7 +2646,7 @@ const STYLES = `
 .owner-toggle-on {
   background: var(--moss);
   border-color: var(--moss);
-  color: #fdf9ec;
+  color: #f5f6fa;
 }
 
 .icon-toggle {
@@ -2524,8 +2681,8 @@ const STYLES = `
 .history-desc { font-size: 12.5px; color: var(--ink); }
 
 .reminder-banner {
-  border: 1px solid rgba(179, 130, 43, 0.4);
-  background: rgba(179, 130, 43, 0.09);
+  border: 1px solid rgba(217, 119, 6, 0.4);
+  background: rgba(217, 119, 6, 0.09);
   border-radius: 10px;
   padding: 12px 14px;
   margin-bottom: 18px;
@@ -2552,8 +2709,8 @@ const STYLES = `
 .reminder-days { font-weight: 600; color: var(--moss); font-family: 'IBM Plex Mono', monospace; font-size: 11px; }
 .reminder-overdue .reminder-days { color: var(--rust); }
 .satellite-banner {
-  border-color: rgba(47, 111, 166, 0.4);
-  background: rgba(47, 111, 166, 0.08);
+  border-color: rgba(2, 132, 199, 0.4);
+  background: rgba(2, 132, 199, 0.08);
 }
 .satellite-title { color: var(--focus); }
 .satellite-item { cursor: default; }
@@ -2561,8 +2718,8 @@ const STYLES = `
 .satellite-item .reminder-days { color: var(--focus); }
 .satellite-item-muted { opacity: 0.55; }
 .moisture-sat-banner {
-  border-color: rgba(85, 105, 58, 0.4);
-  background: rgba(85, 105, 58, 0.08);
+  border-color: rgba(21, 128, 61, 0.4);
+  background: rgba(21, 128, 61, 0.08);
 }
 .moisture-sat-title { color: var(--moss); }
 .moisture-sat-item .reminder-days { color: var(--moss); }
@@ -2571,8 +2728,8 @@ const STYLES = `
   align-items: center;
   gap: 8px;
   flex-wrap: wrap;
-  background: rgba(47, 111, 166, 0.08);
-  border: 1px solid rgba(47, 111, 166, 0.3);
+  background: rgba(2, 132, 199, 0.08);
+  border: 1px solid rgba(2, 132, 199, 0.3);
   border-radius: 8px;
   padding: 9px 13px;
   font-size: 12.5px;
@@ -2584,8 +2741,8 @@ const STYLES = `
 .owner-banner {
   margin: 12px 0 0;
   padding: 9px 14px;
-  background: rgba(85, 105, 58, 0.1);
-  border: 1px solid rgba(85, 105, 58, 0.3);
+  background: rgba(21, 128, 61, 0.1);
+  border: 1px solid rgba(21, 128, 61, 0.3);
   border-radius: 8px;
   font-size: 12.5px;
   color: var(--ink-soft);
@@ -2595,8 +2752,8 @@ const STYLES = `
   flex-wrap: wrap;
 }
 .owner-banner-warn {
-  background: rgba(162, 64, 46, 0.1);
-  border-color: rgba(162, 64, 46, 0.32);
+  background: rgba(220, 38, 38, 0.1);
+  border-color: rgba(220, 38, 38, 0.32);
   color: var(--rust);
 }
 .owner-banner-warn .link-btn { color: var(--rust); }
@@ -2661,7 +2818,46 @@ const STYLES = `
   width: 190px;
 }
 
-.app-main { padding: 20px 24px 40px; }
+.app-main { padding: 20px 0 0; }
+
+/* ---- Stat cards (donut + bar list) ---- */
+.stat-row {
+  display: grid;
+  grid-template-columns: minmax(220px, 320px) 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.stat-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px 20px;
+  box-shadow: 0 1px 2px rgba(20, 20, 40, 0.04), 0 8px 24px rgba(20, 20, 40, 0.05);
+}
+.stat-card-head { margin-bottom: 6px; }
+.stat-card-head h3 { margin: 0; font-family: 'Kanit', sans-serif; font-size: 15px; font-weight: 600; color: var(--ink); }
+.donut-wrap { position: relative; display: flex; justify-content: center; margin: 6px 0; }
+.donut-center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.donut-center-num { font-family: 'Kanit', sans-serif; font-size: 30px; font-weight: 700; color: var(--ink); line-height: 1; }
+.donut-center-label { font-size: 11px; color: var(--ink-soft); margin-top: 2px; }
+.donut-legend { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
+.donut-legend-item { display: flex; align-items: center; gap: 7px; font-size: 12px; color: var(--ink-soft); }
+.donut-legend-item b { color: var(--ink); margin-left: auto; font-family: 'IBM Plex Mono', monospace; }
+.donut-legend-dot { width: 9px; height: 9px; border-radius: 999px; flex-shrink: 0; }
+.donut-legend-total { border-top: 1px dashed var(--line); padding-top: 8px; margin-top: 2px; }
+.bar-list { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+.bar-list-row { display: flex; align-items: center; gap: 10px; }
+.bar-list-code {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--clay);
+  width: 32px;
+  flex-shrink: 0;
+}
+.bar-list-track { flex: 1; height: 9px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+.bar-list-fill { height: 100%; border-radius: 999px; }
+.bar-list-value { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--ink); width: 20px; text-align: right; flex-shrink: 0; }
 
 /* ---- Overview ---- */
 .province-section { margin-bottom: 28px; }
@@ -2673,7 +2869,7 @@ const STYLES = `
   margin-bottom: 12px;
 }
 .province-heading h2 {
-  font-family: 'Taviraj', serif;
+  font-family: 'Kanit', sans-serif;
   font-size: 19px;
   margin: 0;
   font-weight: 600;
@@ -2691,12 +2887,13 @@ const STYLES = `
 .plot-card {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 14px;
   padding: 14px;
   cursor: pointer;
-  transition: border-color 0.15s ease, transform 0.1s ease;
+  box-shadow: 0 1px 2px rgba(20, 20, 40, 0.03), 0 6px 16px rgba(20, 20, 40, 0.04);
+  transition: border-color 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
 }
-.plot-card:hover { border-color: var(--clay); transform: translateY(-1px); }
+.plot-card:hover { border-color: var(--clay); transform: translateY(-2px); box-shadow: 0 4px 10px rgba(20, 20, 40, 0.06), 0 12px 28px rgba(20, 20, 40, 0.08); }
 .plot-card-top { display: flex; align-items: center; gap: 10px; }
 .plot-card-thumb { width: 30px; height: 30px; border-radius: 6px; object-fit: cover; border: 1px solid var(--line-strong); flex-shrink: 0; }
 .plot-card-heading { flex: 1; min-width: 0; }
@@ -2707,7 +2904,7 @@ const STYLES = `
   font-weight: 600;
 }
 .plot-card-name {
-  font-family: 'Taviraj', serif;
+  font-family: 'Kanit', sans-serif;
   font-size: 15px;
   font-weight: 500;
   color: var(--ink);
@@ -2722,9 +2919,9 @@ const STYLES = `
   font-weight: 600;
   white-space: nowrap;
 }
-.pill-active { background: rgba(85,105,58,0.15); color: var(--moss); }
-.pill-pending { background: rgba(120,105,79,0.15); color: var(--ink-soft); }
-.pill-excluded { background: rgba(162,64,46,0.13); color: var(--rust); }
+.pill-active { background: rgba(21,128,61,0.15); color: var(--moss); }
+.pill-pending { background: rgba(91,98,114,0.15); color: var(--ink-soft); }
+.pill-excluded { background: rgba(220,38,38,0.13); color: var(--rust); }
 
 .plot-card-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
 .tag {
@@ -2823,10 +3020,10 @@ const STYLES = `
   color: var(--ink-soft);
   margin-bottom: 2px;
 }
-.detail-title { font-family: 'Taviraj', serif; font-size: 22px; margin: 0; font-weight: 600; }
+.detail-title { font-family: 'Kanit', sans-serif; font-size: 22px; margin: 0; font-weight: 600; }
 .lai-code-badge {
   width: 44px; height: 44px; border-radius: 10px;
-  background: rgba(85,105,58,0.15); color: var(--moss);
+  background: rgba(21,128,61,0.15); color: var(--moss);
   display: flex; align-items: center; justify-content: center; flex-shrink: 0;
 }
 
@@ -2872,8 +3069,8 @@ const STYLES = `
 }
 .lightbox-card img { display: block; width: 100%; height: 100%; max-height: 90vh; object-fit: contain; }
 .modal-close-light {
-  background: rgba(42,35,24,0.55);
-  color: #fdf9ec;
+  background: rgba(4,8,20,0.6);
+  color: #f5f6ff;
   border-radius: 999px;
   padding: 6px;
 }
@@ -2901,12 +3098,12 @@ const STYLES = `
   font-family: 'IBM Plex Mono', monospace;
 }
 .round-tab:hover { border-color: var(--clay); color: var(--ink); }
-.round-tab-active { background: var(--clay); border-color: var(--clay); color: #fdf9ec; }
+.round-tab-active { background: var(--clay); border-color: var(--clay); color: #f5f6fa; }
 .round-tab-add { border-style: dashed; color: var(--moss); font-family: 'IBM Plex Sans Thai', sans-serif; }
 .round-date-row { display: flex; align-items: center; gap: 8px; }
 
 .depth-table-wrap { display: flex; flex-direction: column; gap: 8px; }
-.depth-title { font-family: 'Taviraj', serif; font-size: 15px; font-weight: 600; margin: 0; color: var(--ink); }
+.depth-title { font-family: 'Kanit', sans-serif; font-size: 15px; font-weight: 600; margin: 0; color: var(--ink); }
 .table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
 .data-table { border-collapse: collapse; width: 100%; font-family: 'IBM Plex Mono', monospace; font-size: 12px; }
 .data-table th, .data-table td { padding: 7px 9px; text-align: center; white-space: nowrap; border-bottom: 1px solid var(--line); }
@@ -2921,7 +3118,7 @@ const STYLES = `
 .th-group { border-left: 1px solid var(--line-strong); }
 .th-avg { color: var(--clay); }
 .td-mono { color: var(--ink-soft); font-weight: 600; }
-.td-computed { color: var(--clay-dark); font-weight: 600; background: rgba(162,79,44,0.06); }
+.td-computed { color: var(--clay-dark); font-weight: 600; background: rgba(79,70,229,0.06); }
 .tr-footer { font-weight: 600; }
 .tr-footer td { background: var(--surface-2); }
 
@@ -2935,7 +3132,7 @@ const STYLES = `
   padding: 4px 5px;
   border: 1px solid var(--line-strong);
   border-radius: 5px;
-  background: #fffef9;
+  background: var(--surface-2);
   font-family: 'IBM Plex Mono', monospace;
   font-size: 12px;
   text-align: center;
@@ -2948,7 +3145,7 @@ const STYLES = `
   padding: 7px 9px;
   border: 1px solid var(--line-strong);
   border-radius: 7px;
-  background: #fffef9;
+  background: var(--surface-2);
   font-family: 'IBM Plex Sans Thai', sans-serif;
   font-size: 12.5px;
   color: var(--ink);
@@ -2979,7 +3176,7 @@ const STYLES = `
   font-size: 11.5px;
   font-weight: 600;
   color: var(--moss);
-  background: rgba(85,105,58,0.12);
+  background: rgba(21,128,61,0.12);
   padding: 2px 9px;
   border-radius: 999px;
 }
@@ -2988,7 +3185,7 @@ const STYLES = `
 /* ---- Modal ---- */
 .modal-backdrop {
   position: fixed; inset: 0;
-  background: rgba(42,35,24,0.45);
+  background: rgba(4,8,20,0.75);
   display: flex; align-items: center; justify-content: center;
   z-index: 50; padding: 16px;
 }
@@ -3005,14 +3202,14 @@ const STYLES = `
   position: absolute; top: 12px; right: 12px;
   background: none; border: none; color: var(--ink-soft);
 }
-.modal-title { display: flex; align-items: center; gap: 7px; font-family: 'Taviraj', serif; font-size: 17px; margin: 0 0 2px; }
+.modal-title { display: flex; align-items: center; gap: 7px; font-family: 'Kanit', sans-serif; font-size: 17px; margin: 0 0 2px; }
 .modal-desc { font-size: 12px; color: var(--ink-soft); margin: 0 0 4px; line-height: 1.5; }
 .modal-input {
   border: 1px solid var(--line-strong);
   border-radius: 8px;
   padding: 9px 11px;
   font-size: 13px;
-  background: #fffef9;
+  background: var(--surface-2);
 }
 .modal-error { color: var(--rust); font-size: 12px; }
 .btn {
@@ -3023,7 +3220,7 @@ const STYLES = `
   font-weight: 600;
   margin-top: 4px;
 }
-.btn-primary { background: var(--clay); color: #fdf9ec; }
+.btn-primary { background: var(--clay); color: #f5f6fa; }
 .btn-primary:hover { background: var(--clay-dark); }
 .btn:disabled, .modal-input:disabled { opacity: 0.55; cursor: not-allowed; }
 
@@ -3039,7 +3236,7 @@ const STYLES = `
   font-weight: 500;
 }
 .map-chip:hover { border-color: var(--clay); color: var(--ink); }
-.map-chip-active { background: var(--clay); border-color: var(--clay); color: #fdf9ec; }
+.map-chip-active { background: var(--clay); border-color: var(--clay); color: #f5f6fa; }
 .map-legend {
   margin-left: auto;
   display: flex;
@@ -3060,7 +3257,7 @@ const STYLES = `
 }
 .map-svg { width: 100%; height: auto; border: 1px solid var(--line-strong); border-radius: 10px; }
 .map-plot-marker { cursor: pointer; }
-.map-plot-title { font-family: 'Taviraj', serif; font-size: 16px; font-weight: 600; color: var(--ink); }
+.map-plot-title { font-family: 'Kanit', sans-serif; font-size: 16px; font-weight: 600; color: var(--ink); }
 .leaflet-map-container {
   height: 480px;
   width: 100%;
@@ -3070,8 +3267,8 @@ const STYLES = `
   background: var(--surface-2);
 }
 .map-error-banner {
-  background: rgba(162, 64, 46, 0.1);
-  border: 1px solid rgba(162, 64, 46, 0.3);
+  background: rgba(220, 38, 38, 0.1);
+  border: 1px solid rgba(220, 38, 38, 0.3);
   border-radius: 8px;
   padding: 10px 13px;
   font-size: 12px;
@@ -3112,7 +3309,7 @@ const STYLES = `
   align-items: center;
   gap: 4px;
   color: var(--focus);
-  border-color: rgba(47, 111, 166, 0.4);
+  border-color: rgba(2, 132, 199, 0.4);
 }
 .btn-mini-gps:hover { border-color: var(--focus); }
 .btn-mini-gps:disabled { opacity: 0.6; cursor: wait; }
@@ -3128,14 +3325,201 @@ const STYLES = `
   color: var(--rust);
 }
 
+/* ============================================================
+   Sidebar / Topbar shell
+   ============================================================ */
+.app-shell {
+  display: flex;
+  align-items: stretch;
+  min-height: 100vh;
+}
+.sidebar {
+  --sb-bg-top: #2f2170;
+  --sb-bg-bottom: #1c1444;
+  --sb-text: #f3f0ff;
+  --sb-text-soft: #b7abe0;
+  --sb-active-bg: rgba(255, 255, 255, 0.1);
+  --sb-border: rgba(255, 255, 255, 0.1);
+  width: 264px;
+  flex-shrink: 0;
+  background: linear-gradient(190deg, var(--sb-bg-top) 0%, var(--sb-bg-bottom) 100%);
+  padding: 22px 14px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  overflow-y: auto;
+}
+.sidebar-collapsed { width: 84px; }
+.sidebar-collapsed .sidebar-brand-text,
+.sidebar-collapsed .sidebar-nav-label,
+.sidebar-collapsed .sidebar-sublist { display: none; }
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 8px;
+}
+.sidebar-brand-icon {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sidebar-brand-title { color: var(--sb-text); font-weight: 600; font-size: 14.5px; line-height: 1.3; }
+.sidebar-brand-sub { color: var(--sb-text-soft); font-size: 11px; }
+.sidebar-nav { display: flex; flex-direction: column; gap: 4px; }
+.sidebar-nav-group { display: flex; flex-direction: column; }
+.sidebar-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  border-radius: 10px;
+  padding: 8px;
+  color: var(--sb-text-soft);
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.sidebar-nav-item:hover { background: rgba(255, 255, 255, 0.06); color: var(--sb-text); }
+.sidebar-nav-item-active { background: var(--sb-active-bg); color: var(--sb-text); font-weight: 600; }
+.sidebar-nav-icon {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+.chip-pink { background: #f43f5e; }
+.chip-indigo { background: #6366f1; }
+.chip-green { background: #16a34a; }
+.chip-sky { background: #0284c7; }
+.chip-amber { background: #d97706; }
+.sidebar-nav-label { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sidebar-sublist {
+  margin: 4px 0 10px 12px;
+  padding-left: 30px;
+  border-left: 1px solid var(--sb-border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.sidebar-sub-group { display: flex; flex-direction: column; gap: 2px; }
+.sidebar-sub-group-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--sb-text-soft);
+  margin-bottom: 3px;
+}
+.sidebar-sub-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+  width: 100%;
+  text-align: left;
+  padding: 6px 9px;
+  border-radius: 7px;
+  border: none;
+  background: transparent;
+}
+.sidebar-sub-item:hover { background: rgba(255, 255, 255, 0.07); }
+.sidebar-sub-item-active { background: rgba(255, 255, 255, 0.14); }
+.sidebar-sub-item-code {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  color: #c7bcf2;
+  font-weight: 600;
+}
+.sidebar-sub-item-name {
+  font-size: 11.5px;
+  color: var(--sb-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+.sidebar-sub-item-muted .sidebar-sub-item-name,
+.sidebar-sub-item-muted .sidebar-sub-item-code { opacity: 0.5; }
+
+.main-col { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 24px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+.topbar-menu-btn {
+  background: transparent;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-soft);
+  flex-shrink: 0;
+}
+.topbar-menu-btn:hover { color: var(--clay); border-color: var(--clay); }
+.topbar-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 8px 14px;
+  color: var(--ink-soft);
+  width: 100%;
+  max-width: 360px;
+}
+.topbar-search input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 13px;
+  color: var(--ink);
+  width: 100%;
+}
+.topbar-spacer { flex: 1; }
+.main-scroll { padding: 0 24px 40px; }
+.detail-content-full { padding-top: 20px; }
+
+@media (max-width: 900px) {
+  .sidebar { position: fixed; inset: 0 auto 0 0; z-index: 20; box-shadow: 0 0 0 2000px rgba(0,0,0,0.35); }
+  .sidebar-collapsed { width: 0; padding-left: 0; padding-right: 0; overflow: hidden; }
+}
+
 @media (max-width: 720px) {
   .detail-layout { flex-direction: column; }
   .side-rail { width: 100%; flex-direction: row; overflow-x: auto; position: static; }
   .side-group { flex-shrink: 0; }
-  .app-header { padding: 16px 14px 0; }
-  .app-main { padding: 14px 14px 30px; }
+  .app-main { padding: 14px 0 0; }
   .search-box input { width: 130px; }
   .leaflet-map-container { height: 360px; }
+  .topbar { padding: 10px 14px; flex-wrap: wrap; }
+  .main-scroll { padding: 0 14px 30px; }
+  .sidebar { width: 240px; }
+  .stat-row { grid-template-columns: 1fr; }
 }
 `;
 
